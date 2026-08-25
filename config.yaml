@@ -1,0 +1,228 @@
+project:
+  name: SVM
+  seed: 20260812
+
+paths:
+  work_dir: ./work
+  results_dir: ./results
+  cache_dir: ./cache
+
+datasets:
+  online_boutique:
+    kind: rcaeval_csv
+    path: /storage/datasets/external/online-causal-rca/rcaeval/online-boutique
+    fault_types: [cpu, mem, disk, delay, loss]
+  sock_shop_2:
+    kind: rcaeval_csv
+    path: /storage/datasets/external/online-causal-rca/rcaeval/sock-shop-2
+    fault_types: [cpu, mem, disk, delay, loss]
+  train_ticket:
+    kind: rcaeval_csv
+    path: /storage/datasets/external/online-causal-rca/rcaeval/train-ticket
+    fault_types: [cpu, mem, disk, delay, loss]
+  ops_lite_sample:
+    kind: ops_lite_parquet
+    path: /storage/datasets/external/online-causal-rca/ops-lite-sample
+
+models:
+  expensive_operator:
+    id: Qwen3.5-9B
+    path: /storage/models/Qwen/Qwen3.5-9B
+  recommendation_candidate:
+    id: Qwen3.5-27B
+    path: /storage/models/Qwen/Qwen3.5-27B
+
+workload_policy:
+  primary: code_repositories
+  secondary: ops_lite_sample
+  rcaeval_role: scalability_and_cross_system_generalization
+  rcaeval_pipeline_layers: 4
+  rcaeval_l2_status: unavailable
+
+inference:
+  data_parallel:
+    enabled: true
+    devices: ["0", "1", "2", "3", "4", "5", "6", "7"]
+    instances: 8
+    # Constant modulus. Never replace with the count of healthy/eligible
+    # instances: the divisor has to survive an instance going down, otherwise
+    # every request silently re-routes and the oracle mixes numeric regimes.
+    fixed_instance_count: 8
+    routing: sha256_request_id_mod_fixed_instance_count
+    routing_version: "0.6.1"
+    # A request has exactly one legal instance. If it is not serving, fail the
+    # stage (or block); re-routing is forbidden.
+    on_instance_unavailable: fail
+    one_model_instance_per_device: true
+    cpu_threads_per_instance: 8
+    interop_threads_per_instance: 1
+    # Capacity-aware second routing class: Ada OOMs above ~8K tokens, Blackwell
+    # does not. This is a second *constant* modulus selected by a deterministic
+    # function of the prompt's token count, not a runtime eligibility set.
+    long_context_threshold_tokens: 8192
+    long_context_devices: ["4", "5", "6", "7"]
+    long_context_fixed_instance_count: 4
+    # per_request: one sequence per batch, padded to its own length; the only
+    #   shape independent of which other requests were scheduled.
+    # fixed: every batch padded to a declared rectangle.
+    # dynamic: shape follows arriving requests; NOT cache-eligible.
+    batch_shape_policy: per_request
+    # Declared width ladder with a declared row count per width. Each batch is
+    # padded to the smallest bucket that fits every prompt in it, so a
+    # 300-token module prompt is not padded out to the 6K-token worst case.
+    # Rows shrink as width grows because eager attention allocates an
+    # (rows x heads x width x width) float32 buffer: 8 rows at 4096 tokens is
+    # ~17 GB and OOMs the 44 GiB Ada cards. Over-long prompts are refused,
+    # never truncated. The ladder is part of backend_version; the width and row
+    # count actually used are part of each entry's execution fingerprint.
+    fixed_batch_rows_by_bucket:
+      512: 8
+      1024: 4
+      2048: 2
+      4096: 1
+      8192: 1
+
+environment:
+  backend_python: /home/dragonfly/codes/CardioMDT-Causal/.venv/bin/python
+  backend_packages:
+    - vllm
+    - torch
+    - transformers
+    - flash-attn
+    - xformers
+
+determinism:
+  backend: transformers
+  gpu_device: "5"
+  num_inputs: 200
+  repeats: 100
+  batch_size: 200
+  temperature: 0.0
+  top_p: 1.0
+  enable_thinking: false
+  seed: 20260812
+  max_tokens: 64
+  tensor_parallel_size: 1
+  dtype: bfloat16
+  max_model_len: 2048
+  max_num_seqs: 200
+  max_num_batched_tokens: 32768
+  gpu_memory_utilization: 0.60
+  batch_invariant: true
+  fla_packed_recurrent_decode: false
+  attention_backend: FLASH_ATTN
+  async_scheduling: false
+  enforce_eager: true
+  enable_prefix_caching: false
+  trust_remote_code: false
+  transformers:
+    attention_implementation: eager
+    deterministic_algorithms: true
+    force_pure_torch_gdn: true
+    disable_tf32: true
+
+# Declared design parameters for Phase 1. Recorded here so the decisions are
+# reviewable now; NOT implemented in Phase 0.6 and not read by any Phase 0.6
+# code path.
+phase1_design:
+  aggregation_bound:
+    # L4 currently receives all 49 L3 artifacts in full (~10K tokens), which
+    # grows linearly with service count and makes the scalability experiment
+    # explode. Phase 1 passes full text only for severity >= medium and a
+    # counts-only summary for the rest.
+    implemented: false
+    full_text_min_severity: medium
+    remainder_representation: severity_counts_only
+    ablation_axis: true
+    ablation_levels: [unbounded, severity_medium, severity_high, top_k]
+    top_k: 10
+  primary_metrics:
+    # F4's headline number must be the saving inside the candidate set whose
+    # prompt hash changed. Savings measured against B0 are also available to
+    # B4 (full refresh on dependency change) for free and may only be quoted
+    # as a secondary figure.
+    kill_switch_primary: P(semantic delta | prompt hash changed)
+    call_saving_primary_denominator: prompt_hash_changed_candidates
+    call_saving_secondary_denominator: all_logical_artifacts_b0
+
+phase0_5:
+  ops_lite_prompt_probe:
+    case_id: batch-01KQJ4HFBFRVJAYATV94V0ABJB
+    window_offset_s: 120
+    window_size_s: 60
+    # Serialization granularity is a sweep axis (Phase 0.6.3), not a constant.
+    metric_granularity: stats5
+    top_log_templates: 12
+    top_metrics: 12
+    top_trace_edges: 40
+    max_input_tokens: 16384
+    max_output_tokens:
+      # v2 L1 adds a per-signal `deviation` field; at 384 the median output hit
+      # the cap exactly and 55-60% of L1 artifacts came back as invalid JSON.
+      L1: 768
+      L2: 1024
+      L3: 384
+      L4: 1024
+      L5: 768
+    max_validation_retries: 1
+  budget:
+    window_size_s: 60
+    code_repositories: 12
+    commits_per_repository: 400
+    source_files_per_repository: 200
+    modules_per_repository: 20
+    changed_files_per_commit: 3
+    modules_per_commit: 2
+    code_prompt_gpu_cost_multiplier: 1.50
+    ops_lite_complete_cases: 16
+    ops_lite_intervals_per_case: 2
+    ops_lite_interval_seconds: 300
+    rcaeval_cases_per_system: 20
+    rcaeval_systems: 3
+    rcaeval_service_counts: [13, 19, 65]
+    rcaeval_windows_per_case: [12, 12, 16]
+    rcaeval_case_duration_seconds: [720, 720, 960]
+    model_ablation_artifacts: 10000
+    model_change_artifacts: 10000
+    judge_ambiguous_fraction: 0.10
+    judge_consistency_pairs: 200
+    judge_consistency_repeats: 20
+    proxy_gpu_cost_ratio_to_9b: 0.06
+    judge_gpu_cost_ratio_to_9b: 4.50
+    size_ablation_gpu_cost_ratios_to_9b:
+      Qwen3.5-0.8B: 0.089
+      Qwen3.5-2B: 0.222
+      Qwen3.5-4B: 0.444
+      Qwen3.5-27B: 3.0
+    model_change_gpu_cost_ratios_to_9b:
+      Qwen3.6-27B: 3.0
+      Qwen3.5-27B-FP8: 1.5
+      Qwen3.5-27B-GPTQ-Int4: 0.75
+      Qwen3.5-35B-A3B: 0.60
+    cost_conversion_artifacts: 10000
+    cost_conversion_gpu_cost_ratio_to_9b: 4.0
+    budget_contingency_fraction: 0.20
+    gpu_hour_limit: 400
+    reduction_plans:
+      recommended:
+        code_repositories: 10
+        commits_per_repository: 300
+        window_size_s: 120
+        rcaeval_cases_per_system: 10
+        model_ablation_artifacts: 2000
+        model_change_artifacts: 2000
+        judge_consistency_pairs: 50
+        cost_conversion_artifacts: 2000
+        ops_window_sensitivity_cases: 4
+        ops_window_sensitivity_window_size_s: 60
+      hard_cap:
+        code_repositories: 6
+        commits_per_repository: 200
+        window_size_s: 300
+        rcaeval_cases_per_system: 5
+        model_ablation_artifacts: 500
+        model_change_artifacts: 500
+        judge_consistency_pairs: 25
+        cost_conversion_artifacts: 500
+        ops_window_sensitivity_cases: 0
+        ops_window_sensitivity_window_size_s: 60

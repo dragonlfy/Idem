@@ -1,0 +1,71 @@
+{
+  "rows": [
+    {
+      "B0_per_commit": 75.8175,
+      "B4_per_commit": 7.2075,
+      "calls_per_commit": 3.7325,
+      "calls_per_refresh": 3.732,
+      "commits_covered": 400,
+      "max_staleness_commits": 0,
+      "mean_changed_files_per_refresh": 2.4,
+      "reduction_vs_B4": 1.931,
+      "refreshes": 400,
+      "saving_vs_B0": 0.95077,
+      "stride_commits": 1
+    },
+    {
+      "B0_per_commit": 37.905,
+      "B4_per_commit": 4.655,
+      "calls_per_commit": 2.5325,
+      "calls_per_refresh": 5.065,
+      "commits_covered": 400,
+      "max_staleness_commits": 1,
+      "mean_changed_files_per_refresh": 3.2,
+      "reduction_vs_B4": 1.8381,
+      "refreshes": 200,
+      "saving_vs_B0": 0.933188,
+      "stride_commits": 2
+    },
+    {
+      "B0_per_commit": 18.9375,
+      "B4_per_commit": 3.1675,
+      "calls_per_commit": 1.7675,
+      "calls_per_refresh": 7.07,
+      "commits_covered": 400,
+      "max_staleness_commits": 3,
+      "mean_changed_files_per_refresh": 4.65,
+      "reduction_vs_B4": 1.7921,
+      "refreshes": 100,
+      "saving_vs_B0": 0.906667,
+      "stride_commits": 4
+    },
+    {
+      "B0_per_commit": 9.4625,
+      "B4_per_commit": 2.01,
+      "calls_per_commit": 1.195,
+      "calls_per_refresh": 9.56,
+      "commits_covered": 400,
+      "max_staleness_commits": 7,
+      "mean_changed_files_per_refresh": 6.56,
+      "reduction_vs_B4": 1.682,
+      "refreshes": 50,
+      "saving_vs_B0": 0.873712,
+      "stride_commits": 8
+    },
+    {
+      "B0_per_commit": 4.7438,
+      "B4_per_commit": 1.3875,
+      "calls_per_commit": 0.8594,
+      "calls_per_refresh": 13.75,
+      "commits_covered": 320,
+      "max_staleness_commits": 15,
+      "mean_changed_files_per_refresh": 10.5,
+      "reduction_vs_B4": 1.6145,
+      "refreshes": 20,
+      "saving_vs_B0": 0.818841,
+      "stride_commits": 16
+    }
+  ],
+  "schema_version": 1,
+  "summary": "Batching k commits into one refresh cuts calls per commit from 3.73 at k=1 to 0.86 at k=16, but it is not free on either side. The advantage over dependency-triggered refresh narrows from 1.93x to 1.61x as the reachable set widens (2.4 to 10.5 changed files per refresh), and an artifact may lag its input by up to k-1 commits -- the staleness the deterministic layers otherwise eliminate. Batching therefore trades the paper's zero-staleness guarantee for throughput, and the two must be reported together."
+}

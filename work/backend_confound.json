@@ -1,0 +1,18 @@
+{
+  "backend": "vLLM",
+  "backend_delta": -0.008192546583850935,
+  "excluded_invalid_json_pairs": 39,
+  "model": "Qwen3.5-9B",
+  "pairs_comparable": 161,
+  "reference_backend": "Transformers, pinned batch shape",
+  "reference_stability": 0.679,
+  "schema_version": 1,
+  "stability": 0.6708074534161491,
+  "stability_ci95": [
+    0.594979,
+    0.738675
+  ],
+  "stable": 108,
+  "summary": "Same model (Qwen3.5-9B), same 161 comparable null pairs, same serial issue pattern, backend swapped from Transformers with a pinned batch shape to vLLM: decision stability 0.671 (95% CI 0.595-0.739) against 0.679 measured under Transformers, a difference of -0.008. The served 27B-class point reports 0.834; subtracting this backend effect leaves 0.842 as the part not attributable to the inference stack, against 0.679 at 9B. Generation and quantization remain confounded there and are not isolated by this run.",
+  "wall_seconds": 1457.1
+}

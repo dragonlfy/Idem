@@ -1,0 +1,320 @@
+{
+  "calls_per_revision": {
+    "B0": 165.59,
+    "B4": 24.172,
+    "B4_hash": 4.43,
+    "equality": 4.937,
+    "ours": 4.428
+  },
+  "examples_pruned_beyond_hash": [
+    {
+      "artifact": "C2:tests",
+      "repository": "commander.js",
+      "sha": "373f660f6f"
+    },
+    {
+      "artifact": "C2:tests/e2e",
+      "repository": "etcd",
+      "sha": "c9345e5cec"
+    },
+    {
+      "artifact": "C2:helpers",
+      "repository": "yargs",
+      "sha": "d90af45f18"
+    }
+  ],
+  "per_repository": [
+    {
+      "B0": 1800,
+      "B4": 312,
+      "B4_hash": 90,
+      "ours": 90,
+      "pruned_beyond_hash": 0,
+      "reduction_vs_B4_hash": 1.0,
+      "repository": "requests"
+    },
+    {
+      "B0": 3741,
+      "B4": 570,
+      "B4_hash": 291,
+      "ours": 291,
+      "pruned_beyond_hash": 0,
+      "reduction_vs_B4_hash": 1.0,
+      "repository": "click"
+    },
+    {
+      "B0": 4240,
+      "B4": 881,
+      "B4_hash": 506,
+      "ours": 506,
+      "pruned_beyond_hash": 0,
+      "reduction_vs_B4_hash": 1.0,
+      "repository": "flask"
+    },
+    {
+      "B0": 2522,
+      "B4": 258,
+      "B4_hash": 84,
+      "ours": 84,
+      "pruned_beyond_hash": 0,
+      "reduction_vs_B4_hash": 1.0,
+      "repository": "attrs"
+    },
+    {
+      "B0": 7240,
+      "B4": 133,
+      "B4_hash": 60,
+      "ours": 60,
+      "pruned_beyond_hash": 0,
+      "reduction_vs_B4_hash": 1.0,
+      "repository": "express"
+    },
+    {
+      "B0": 1853,
+      "B4": 201,
+      "B4_hash": 105,
+      "ours": 105,
+      "pruned_beyond_hash": 0,
+      "reduction_vs_B4_hash": 1.0,
+      "repository": "lodash"
+    },
+    {
+      "B0": 763,
+      "B4": 144,
+      "B4_hash": 75,
+      "ours": 75,
+      "pruned_beyond_hash": 0,
+      "reduction_vs_B4_hash": 1.0,
+      "repository": "chalk"
+    },
+    {
+      "B0": 4265,
+      "B4": 148,
+      "B4_hash": 93,
+      "ours": 93,
+      "pruned_beyond_hash": 0,
+      "reduction_vs_B4_hash": 1.0,
+      "repository": "gin"
+    },
+    {
+      "B0": 1612,
+      "B4": 92,
+      "B4_hash": 82,
+      "ours": 82,
+      "pruned_beyond_hash": 0,
+      "reduction_vs_B4_hash": 1.0,
+      "repository": "cobra"
+    },
+    {
+      "B0": 2291,
+      "B4": 144,
+      "B4_hash": 107,
+      "ours": 107,
+      "pruned_beyond_hash": 0,
+      "reduction_vs_B4_hash": 1.0,
+      "repository": "logrus"
+    },
+    {
+      "B0": 11162,
+      "B4": 781,
+      "B4_hash": 144,
+      "ours": 144,
+      "pruned_beyond_hash": 0,
+      "reduction_vs_B4_hash": 1.0,
+      "repository": "axios"
+    },
+    {
+      "B0": 15012,
+      "B4": 366,
+      "B4_hash": 129,
+      "ours": 129,
+      "pruned_beyond_hash": 0,
+      "reduction_vs_B4_hash": 1.0,
+      "repository": "black"
+    },
+    {
+      "B0": 7338,
+      "B4": 931,
+      "B4_hash": 673,
+      "ours": 673,
+      "pruned_beyond_hash": 1,
+      "reduction_vs_B4_hash": 1.0,
+      "repository": "commander.js"
+    },
+    {
+      "B0": 15120,
+      "B4": 161,
+      "B4_hash": 37,
+      "ours": 37,
+      "pruned_beyond_hash": 0,
+      "reduction_vs_B4_hash": 1.0,
+      "repository": "dayjs"
+    },
+    {
+      "B0": 417,
+      "B4": 107,
+      "B4_hash": 44,
+      "ours": 44,
+      "pruned_beyond_hash": 0,
+      "reduction_vs_B4_hash": 1.0,
+      "repository": "debug"
+    },
+    {
+      "B0": 425,
+      "B4": 127,
+      "B4_hash": 102,
+      "ours": 102,
+      "pruned_beyond_hash": 0,
+      "reduction_vs_B4_hash": 1.0,
+      "repository": "errors"
+    },
+    {
+      "B0": 51638,
+      "B4": 11348,
+      "B4_hash": 512,
+      "ours": 511,
+      "pruned_beyond_hash": 1,
+      "reduction_vs_B4_hash": 1.002,
+      "repository": "etcd"
+    },
+    {
+      "B0": 400,
+      "B4": 112,
+      "B4_hash": 107,
+      "ours": 107,
+      "pruned_beyond_hash": 0,
+      "reduction_vs_B4_hash": 1.0,
+      "repository": "godotenv"
+    },
+    {
+      "B0": 3650,
+      "B4": 350,
+      "B4_hash": 331,
+      "ours": 331,
+      "pruned_beyond_hash": 0,
+      "reduction_vs_B4_hash": 1.0,
+      "repository": "got"
+    },
+    {
+      "B0": 19858,
+      "B4": 801,
+      "B4_hash": 98,
+      "ours": 98,
+      "pruned_beyond_hash": 0,
+      "reduction_vs_B4_hash": 1.0,
+      "repository": "gunicorn"
+    },
+    {
+      "B0": 800,
+      "B4": 97,
+      "B4_hash": 58,
+      "ours": 58,
+      "pruned_beyond_hash": 0,
+      "reduction_vs_B4_hash": 1.0,
+      "repository": "itsdangerous"
+    },
+    {
+      "B0": 2760,
+      "B4": 695,
+      "B4_hash": 351,
+      "ours": 351,
+      "pruned_beyond_hash": 0,
+      "reduction_vs_B4_hash": 1.0,
+      "repository": "jinja"
+    },
+    {
+      "B0": 480,
+      "B4": 295,
+      "B4_hash": 114,
+      "ours": 114,
+      "pruned_beyond_hash": 0,
+      "reduction_vs_B4_hash": 1.0,
+      "repository": "more-itertools"
+    },
+    {
+      "B0": 433,
+      "B4": 157,
+      "B4_hash": 113,
+      "ours": 113,
+      "pruned_beyond_hash": 0,
+      "reduction_vs_B4_hash": 1.0,
+      "repository": "ms"
+    },
+    {
+      "B0": 751,
+      "B4": 116,
+      "B4_hash": 89,
+      "ours": 89,
+      "pruned_beyond_hash": 0,
+      "reduction_vs_B4_hash": 1.0,
+      "repository": "mux"
+    },
+    {
+      "B0": 24602,
+      "B4": 7886,
+      "B4_hash": 499,
+      "ours": 499,
+      "pruned_beyond_hash": 0,
+      "reduction_vs_B4_hash": 1.0,
+      "repository": "pydantic"
+    },
+    {
+      "B0": 2989,
+      "B4": 511,
+      "B4_hash": 129,
+      "ours": 129,
+      "pruned_beyond_hash": 0,
+      "reduction_vs_B4_hash": 1.0,
+      "repository": "testify"
+    },
+    {
+      "B0": 3840,
+      "B4": 755,
+      "B4_hash": 146,
+      "ours": 146,
+      "pruned_beyond_hash": 0,
+      "reduction_vs_B4_hash": 1.0,
+      "repository": "urllib3"
+    },
+    {
+      "B0": 1704,
+      "B4": 104,
+      "B4_hash": 75,
+      "ours": 75,
+      "pruned_beyond_hash": 0,
+      "reduction_vs_B4_hash": 1.0,
+      "repository": "viper"
+    },
+    {
+      "B0": 5025,
+      "B4": 223,
+      "B4_hash": 164,
+      "ours": 163,
+      "pruned_beyond_hash": 1,
+      "reduction_vs_B4_hash": 1.0061,
+      "repository": "yargs"
+    },
+    {
+      "B0": 6600,
+      "B4": 1167,
+      "B4_hash": 85,
+      "ours": 85,
+      "pruned_beyond_hash": 0,
+      "reduction_vs_B4_hash": 1.0,
+      "repository": "zap"
+    }
+  ],
+  "reduction_vs_B4": 5.4586,
+  "reduction_vs_B4_hash": 1.0004,
+  "revisions": 1240,
+  "schema_version": 1,
+  "totals": {
+    "B0": 205331,
+    "B4": 29973,
+    "B4_hash": 5493,
+    "equality": 6122,
+    "equality_beyond_B4hash": 629,
+    "ours": 5491,
+    "pruned_beyond_hash": 3
+  }
+}

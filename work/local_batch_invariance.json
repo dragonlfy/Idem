@@ -1,0 +1,10 @@
+{
+  "ci95": [
+    0.088894,
+    0.353095
+  ],
+  "identical": 6,
+  "pairs": 32,
+  "schema_version": 1,
+  "summary": "On the local Transformers path with deterministic algorithms enabled, eager attention and TF32 disabled, the same 32 prompts issued one per batch and issued together agree byte for byte on 6 of 32 (95% CI [0.088894, 0.353095]). Batch composition perturbs this path too, so the inflation measurement reflects propagation rather than the absence of perturbation."
+}

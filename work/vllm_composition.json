@@ -1,0 +1,131 @@
+{
+  "concurrency": 32,
+  "control_serial_vs_serial": {
+    "decision_ci95": [
+      0.961523,
+      1.0
+    ],
+    "decision_comparable": 96,
+    "decision_identical": 96,
+    "decision_identical_rate": 1.0,
+    "pairs": 96,
+    "text_ci95": [
+      0.961523,
+      1.0
+    ],
+    "text_identical": 96,
+    "text_identical_rate": 1.0
+  },
+  "endpoint": "<redacted>",
+  "model": "Qwen3.8-27B-FP8",
+  "schema_version": 1,
+  "seconds": {
+    "A_serial": 198.53,
+    "B_serial": 194.5,
+    "C_concurrent_16": 43.07,
+    "C_concurrent_2": 111.95,
+    "C_concurrent_32": 43.11,
+    "C_concurrent_4": 65.88,
+    "C_concurrent_8": 44.16
+  },
+  "summary": "On a vLLM endpoint serving Qwen3.8-27B-FP8 with temperature 0, top_p 1 and a fixed seed, repeating the same 96 prompts serially reproduces 96/96 outputs byte for byte, so the server is deterministic when nothing else shares the batch. Issuing the very same prompts with 32 requests in flight reproduces only 12/96, and the decision projection still differs on 9 of 94 comparable pairs. Batch composition, not sampling, is what moves the answer: continuous batching makes a call a function of its neighbours, so exact reuse across such an endpoint is unsound unless the batch shape is pinned -- which is what the local configuration does, and where it measures 320/320 invariance.",
+  "sweep_by_concurrency": {
+    "16": {
+      "decision_ci95": [
+        0.76998,
+        0.911099
+      ],
+      "decision_comparable": 96,
+      "decision_identical": 82,
+      "decision_identical_rate": 0.854167,
+      "pairs": 96,
+      "text_ci95": [
+        0.050108,
+        0.168655
+      ],
+      "text_identical": 9,
+      "text_identical_rate": 0.09375
+    },
+    "2": {
+      "decision_ci95": [
+        0.857068,
+        0.964233
+      ],
+      "decision_comparable": 96,
+      "decision_identical": 89,
+      "decision_identical_rate": 0.927083,
+      "pairs": 96,
+      "text_ci95": [
+        0.139107,
+        0.300004
+      ],
+      "text_identical": 20,
+      "text_identical_rate": 0.208333
+    },
+    "32": {
+      "decision_ci95": [
+        0.827957,
+        0.948809
+      ],
+      "decision_comparable": 94,
+      "decision_identical": 85,
+      "decision_identical_rate": 0.904255,
+      "pairs": 96,
+      "text_ci95": [
+        0.072971,
+        0.205886
+      ],
+      "text_identical": 12,
+      "text_identical_rate": 0.125
+    },
+    "4": {
+      "decision_ci95": [
+        0.831345,
+        0.949892
+      ],
+      "decision_comparable": 96,
+      "decision_identical": 87,
+      "decision_identical_rate": 0.90625,
+      "pairs": 96,
+      "text_ci95": [
+        0.072971,
+        0.205886
+      ],
+      "text_identical": 12,
+      "text_identical_rate": 0.125
+    },
+    "8": {
+      "decision_ci95": [
+        0.870289,
+        0.971044
+      ],
+      "decision_comparable": 96,
+      "decision_identical": 90,
+      "decision_identical_rate": 0.9375,
+      "pairs": 96,
+      "text_ci95": [
+        0.050108,
+        0.168655
+      ],
+      "text_identical": 9,
+      "text_identical_rate": 0.09375
+    }
+  },
+  "treatment_serial_vs_concurrent": {
+    "decision_ci95": [
+      0.827957,
+      0.948809
+    ],
+    "decision_comparable": 94,
+    "decision_identical": 85,
+    "decision_identical_rate": 0.904255,
+    "pairs": 96,
+    "text_ci95": [
+      0.072971,
+      0.205886
+    ],
+    "text_identical": 12,
+    "text_identical_rate": 0.125
+  },
+  "valid_outputs_in_A": 96
+}

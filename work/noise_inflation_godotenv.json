@@ -1,0 +1,78 @@
+{
+  "dynamic": {
+    "calls": {
+      "C1": 15,
+      "C2": 8,
+      "C3": 6
+    },
+    "calls_per_revision": 1.381,
+    "per_revision": [
+      9,
+      5,
+      4,
+      0,
+      0,
+      0,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      4,
+      0,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0
+    ],
+    "regime": "dynamic",
+    "revisions": 21,
+    "steady_state_per_revision": 1.0,
+    "total_calls": 29,
+    "wall_seconds": 153.7
+  },
+  "inflation": 1.0526,
+  "per_request": {
+    "calls": {
+      "C1": 15,
+      "C2": 8,
+      "C3": 5
+    },
+    "calls_per_revision": 1.333,
+    "per_revision": [
+      9,
+      5,
+      3,
+      0,
+      0,
+      0,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      4,
+      0,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0
+    ],
+    "regime": "per_request",
+    "revisions": 21,
+    "steady_state_per_revision": 0.95,
+    "total_calls": 28,
+    "wall_seconds": 163.1
+  },
+  "repository": "godotenv",
+  "schema_version": 1,
+  "summary": "Running the maintained pipeline on godotenv for 21 revisions, with parents reading their children's actual outputs: under a composition-invariant batch shape the store settles at 0.95 calls per revision, and under the engine's own batching at 1.0 --- an inflation of 1.05x. The extra calls are not staleness and not error: they are artifacts recomputed because a child's output moved when nothing about its input did. This, rather than disagreement with an arbitrary re-draw, is what nondeterminism costs a maintenance layer."
+}

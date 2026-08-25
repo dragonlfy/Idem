@@ -1,0 +1,135 @@
+{
+  "per_repository": [
+    {
+      "B4_calls": 312,
+      "aggregate": 2,
+      "change_summary": 0,
+      "gap": 222,
+      "importer_file": 218,
+      "module_no_member": 0,
+      "module_with_changed_member": 2,
+      "our_calls": 90,
+      "ours_not_in_B4": 0,
+      "repository": "requests"
+    },
+    {
+      "B4_calls": 570,
+      "aggregate": 0,
+      "change_summary": 0,
+      "gap": 279,
+      "importer_file": 279,
+      "module_no_member": 0,
+      "module_with_changed_member": 0,
+      "our_calls": 291,
+      "ours_not_in_B4": 0,
+      "repository": "click"
+    },
+    {
+      "B4_calls": 881,
+      "aggregate": 0,
+      "change_summary": 0,
+      "gap": 375,
+      "importer_file": 343,
+      "module_no_member": 15,
+      "module_with_changed_member": 17,
+      "our_calls": 506,
+      "ours_not_in_B4": 0,
+      "repository": "flask"
+    },
+    {
+      "B4_calls": 258,
+      "aggregate": 5,
+      "change_summary": 0,
+      "gap": 174,
+      "importer_file": 152,
+      "module_no_member": 11,
+      "module_with_changed_member": 6,
+      "our_calls": 84,
+      "ours_not_in_B4": 0,
+      "repository": "attrs"
+    },
+    {
+      "B4_calls": 133,
+      "aggregate": 2,
+      "change_summary": 0,
+      "gap": 73,
+      "importer_file": 40,
+      "module_no_member": 28,
+      "module_with_changed_member": 3,
+      "our_calls": 60,
+      "ours_not_in_B4": 0,
+      "repository": "express"
+    },
+    {
+      "B4_calls": 201,
+      "aggregate": 9,
+      "change_summary": 0,
+      "gap": 96,
+      "importer_file": 63,
+      "module_no_member": 10,
+      "module_with_changed_member": 14,
+      "our_calls": 105,
+      "ours_not_in_B4": 0,
+      "repository": "lodash"
+    },
+    {
+      "B4_calls": 144,
+      "aggregate": 0,
+      "change_summary": 0,
+      "gap": 69,
+      "importer_file": 56,
+      "module_no_member": 12,
+      "module_with_changed_member": 1,
+      "our_calls": 75,
+      "ours_not_in_B4": 0,
+      "repository": "chalk"
+    },
+    {
+      "B4_calls": 148,
+      "aggregate": 2,
+      "change_summary": 0,
+      "gap": 55,
+      "importer_file": 44,
+      "module_no_member": 6,
+      "module_with_changed_member": 3,
+      "our_calls": 93,
+      "ours_not_in_B4": 0,
+      "repository": "gin"
+    },
+    {
+      "B4_calls": 92,
+      "aggregate": 2,
+      "change_summary": 0,
+      "gap": 10,
+      "importer_file": 6,
+      "module_no_member": 0,
+      "module_with_changed_member": 2,
+      "our_calls": 82,
+      "ours_not_in_B4": 0,
+      "repository": "cobra"
+    },
+    {
+      "B4_calls": 144,
+      "aggregate": 4,
+      "change_summary": 0,
+      "gap": 37,
+      "importer_file": 29,
+      "module_no_member": 0,
+      "module_with_changed_member": 4,
+      "our_calls": 107,
+      "ours_not_in_B4": 0,
+      "repository": "logrus"
+    }
+  ],
+  "schema_version": 1,
+  "summary": "Dependency-triggered refresh issues 2883 calls where the two deterministic layers issue 1493, a gap of 1390. The gap decomposes exactly into four over-approximations summing to 1390, with 0 artifacts refreshed by us but not by B4 -- our set is always a subset, which is the soundness check. 1230 (88.5%) are importer file artifacts whose prompt is byte-identical, because a file artifact's prompt reads only that file while B4 follows the import edge; 82 (5.9%) are module artifacts no member of which changed; 52 (3.7%) are module artifacts a member of which did change but whose edit the normalization layer absorbed at the leaf, so the member digests the module prompt reads are equal -- the one place where the two layers compose rather than act independently; and 26 (1.9%) are the architecture artifact proved untouched by the top-k bound. The gap is therefore exactly the difference between what a prompt reads and what dependency analysis assumes it reads -- a property of the artifact schema, which is why it is zero on ops-lite, where a service's prompt reads precisely the evidence that changed.",
+  "totals": {
+    "B4_total": 2883,
+    "aggregate": 26,
+    "importer_file": 1230,
+    "module_no_member": 82,
+    "module_with_changed_member": 52,
+    "ours_not_in_B4": 0,
+    "ours_total": 1493
+  }
+}

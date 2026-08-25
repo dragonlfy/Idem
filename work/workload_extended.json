@@ -1,0 +1,283 @@
+{
+  "note": "CPU-only extension for the collapse verification; the frozen ten remain the workload for anything issuing model calls",
+  "repositories": [
+    {
+      "commits_available": 300,
+      "head_commit": "8068356288978c4f54661ae6f95afe0e0831885e",
+      "languages_present": "python",
+      "logical_artifacts_per_revision": 45,
+      "modules": 6,
+      "oldest_commit_in_range": "a775435c4b3ecb9f8f49b91ccb5403a071a0a4ee",
+      "primary_language": "python",
+      "repository": "requests",
+      "slug": "psf/requests",
+      "source_files": 37,
+      "source_files_excluding_tests": 22
+    },
+    {
+      "commits_available": 300,
+      "head_commit": "9c4dfdaebe0e6b2aabc566eb81f6f10eb5cd6ea1",
+      "languages_present": "python",
+      "logical_artifacts_per_revision": 96,
+      "modules": 16,
+      "oldest_commit_in_range": "a1a5e8e2b86ceaf9a0dba56c26978a6c4fdb111f",
+      "primary_language": "python",
+      "repository": "click",
+      "slug": "pallets/click",
+      "source_files": 78,
+      "source_files_excluding_tests": 32
+    },
+    {
+      "commits_available": 300,
+      "head_commit": "2a8a38b051fc248865730bf3511bf2e2ea325e81",
+      "languages_present": "python",
+      "logical_artifacts_per_revision": 106,
+      "modules": 21,
+      "oldest_commit_in_range": "5fdce4c331ac530280cc941179d364a07f4a1088",
+      "primary_language": "python",
+      "repository": "flask",
+      "slug": "pallets/flask",
+      "source_files": 83,
+      "source_files_excluding_tests": 35
+    },
+    {
+      "commits_available": 300,
+      "head_commit": "c1dc5dcba16ed827aa6dcad896b41a3afedb4e32",
+      "languages_present": "python",
+      "logical_artifacts_per_revision": 64,
+      "modules": 6,
+      "oldest_commit_in_range": "dbb25ce34787a30e2ffa65685f6c689a269c3521",
+      "primary_language": "python",
+      "repository": "attrs",
+      "slug": "python-attrs/attrs",
+      "source_files": 56,
+      "source_files_excluding_tests": 24
+    },
+    {
+      "commits_available": 300,
+      "head_commit": "a3714473feb3d2908add734d340e7755fd85e0a3",
+      "languages_present": "javascript",
+      "logical_artifacts_per_revision": 181,
+      "modules": 38,
+      "oldest_commit_in_range": "a22920707bfd30e083e5b8e076841d226266cb06",
+      "primary_language": "javascript",
+      "repository": "express",
+      "slug": "expressjs/express",
+      "source_files": 141,
+      "source_files_excluding_tests": 50
+    },
+    {
+      "commits_available": 300,
+      "head_commit": "a666ba591064c8011988275790ad7d625279f09c",
+      "languages_present": "javascript",
+      "logical_artifacts_per_revision": 46,
+      "modules": 10,
+      "oldest_commit_in_range": "9fba7be2960e3882e8c32cd8d816d523b0c7f5c2",
+      "primary_language": "javascript",
+      "repository": "lodash",
+      "slug": "lodash/lodash",
+      "source_files": 34,
+      "source_files_excluding_tests": 28
+    },
+    {
+      "commits_available": 300,
+      "head_commit": "661317e6f91fe7c90306c2c48ea9354562ee9146",
+      "languages_present": "javascript|typescript",
+      "logical_artifacts_per_revision": 20,
+      "modules": 4,
+      "oldest_commit_in_range": "0b1c65dfd3b086827819adf03035e64f419cc186",
+      "primary_language": "javascript",
+      "repository": "chalk",
+      "slug": "chalk/chalk",
+      "source_files": 14,
+      "source_files_excluding_tests": 6
+    },
+    {
+      "commits_available": 300,
+      "head_commit": "34dac209ffb6ef85cc78c5d217bbb7ad001d68fd",
+      "languages_present": "go",
+      "logical_artifacts_per_revision": 107,
+      "modules": 7,
+      "oldest_commit_in_range": "081b36ebdbf3635143dacd36b92e48529a98e34e",
+      "primary_language": "go",
+      "repository": "gin",
+      "slug": "gin-gonic/gin",
+      "source_files": 98,
+      "source_files_excluding_tests": 57
+    },
+    {
+      "commits_available": 300,
+      "head_commit": "adbc8813901bba65827259daa8e22ff94ec1f30e",
+      "languages_present": "go",
+      "logical_artifacts_per_revision": 40,
+      "modules": 2,
+      "oldest_commit_in_range": "be1efc850ffcde0411cd78e785ca759498083d1d",
+      "primary_language": "go",
+      "repository": "cobra",
+      "slug": "spf13/cobra",
+      "source_files": 36,
+      "source_files_excluding_tests": 19
+    },
+    {
+      "commits_available": 300,
+      "head_commit": "457e372460c7a80ca7c800b51ebeee5362aaa180",
+      "languages_present": "go",
+      "logical_artifacts_per_revision": 61,
+      "modules": 6,
+      "oldest_commit_in_range": "f25cd754cf33cc725126bb251edd01f180ad31b2",
+      "primary_language": "go",
+      "repository": "logrus",
+      "slug": "sirupsen/logrus",
+      "source_files": 53,
+      "source_files_excluding_tests": 26
+    },
+    {
+      "commits_available": 60,
+      "head_commit": "84a9f3b9a4f3244b8c8e818f557d64c7b964fb25",
+      "primary_language": "javascript",
+      "repository": "axios",
+      "source_files": 239
+    },
+    {
+      "commits_available": 60,
+      "head_commit": "c835e9db6377e6dc55643c83607fa38f17572fad",
+      "primary_language": "python",
+      "repository": "black",
+      "source_files": 345
+    },
+    {
+      "commits_available": 60,
+      "head_commit": "ba6d13ddb4243e5913367734f8c159089ffe7834",
+      "primary_language": "javascript",
+      "repository": "commander.js",
+      "source_files": 171
+    },
+    {
+      "commits_available": 60,
+      "head_commit": "0f6c19e3b63bcc3ff74917cb3a60125020c75648",
+      "primary_language": "javascript",
+      "repository": "dayjs",
+      "source_files": 326
+    },
+    {
+      "commits_available": 60,
+      "head_commit": "f405ade8a4b7a0dc353e0f7390c1be90060f3621",
+      "primary_language": "javascript",
+      "repository": "debug",
+      "source_files": 7
+    },
+    {
+      "commits_available": 60,
+      "head_commit": "87f8819acf6dc28bf5d3c14b334268236d686f48",
+      "primary_language": "go",
+      "repository": "errors",
+      "source_files": 10
+    },
+    {
+      "commits_available": 60,
+      "head_commit": "faafe775bdeeae4b956820c59bfee896171f2512",
+      "primary_language": "go",
+      "repository": "etcd",
+      "source_files": 1102
+    },
+    {
+      "commits_available": 60,
+      "head_commit": "97a2850142438b3c357c1d3439e325181afdcc1d",
+      "primary_language": "go",
+      "repository": "godotenv",
+      "source_files": 5
+    },
+    {
+      "commits_available": 60,
+      "head_commit": "e3924aa1e53a6ca3eb93a43618ce532442a89b40",
+      "primary_language": "typescript",
+      "repository": "got",
+      "source_files": 85
+    },
+    {
+      "commits_available": 60,
+      "head_commit": "f6805fd40e33745ad8aa9ac05e9fa89d8590b0c0",
+      "primary_language": "python",
+      "repository": "gunicorn",
+      "source_files": 438
+    },
+    {
+      "commits_available": 60,
+      "head_commit": "672971d66a2ef9f85151e53283113f33d642dabd",
+      "primary_language": "python",
+      "repository": "itsdangerous",
+      "source_files": 15
+    },
+    {
+      "commits_available": 60,
+      "head_commit": "5ef70112a1ff19c05324ff889dd30405b1002044",
+      "primary_language": "python",
+      "repository": "jinja",
+      "source_files": 60
+    },
+    {
+      "commits_available": 60,
+      "head_commit": "2fe1b2eeb9d75f994113fe3ac76d14b6bcd6fb10",
+      "primary_language": "python",
+      "repository": "more-itertools",
+      "source_files": 7
+    },
+    {
+      "commits_available": 60,
+      "head_commit": "4ff48cec099f0514c3e9bbca18706c9c21122bfb",
+      "primary_language": "typescript",
+      "repository": "ms",
+      "source_files": 8
+    },
+    {
+      "commits_available": 60,
+      "head_commit": "db9d1d0073d27a0a2d9a8c1bc52aa0af4374d265",
+      "primary_language": "go",
+      "repository": "mux",
+      "source_files": 17
+    },
+    {
+      "commits_available": 60,
+      "head_commit": "2151025aa51263f3016502b00010b78e4481eaa1",
+      "primary_language": "python",
+      "repository": "pydantic",
+      "source_files": 571
+    },
+    {
+      "commits_available": 60,
+      "head_commit": "959dbdacf1533e155162811ea90c90117a420463",
+      "primary_language": "go",
+      "repository": "testify",
+      "source_files": 61
+    },
+    {
+      "commits_available": 60,
+      "head_commit": "52dfb19e055baacc4ebc432a2e6012b6d489e4b6",
+      "primary_language": "python",
+      "repository": "urllib3",
+      "source_files": 82
+    },
+    {
+      "commits_available": 60,
+      "head_commit": "528f7416c4b56a4948673984b190bf8713f0c3c4",
+      "primary_language": "go",
+      "repository": "viper",
+      "source_files": 33
+    },
+    {
+      "commits_available": 60,
+      "head_commit": "2a4378bdc2eac9cf7d0cdfe0a52b1b25f779806a",
+      "primary_language": "javascript",
+      "repository": "yargs",
+      "source_files": 101
+    },
+    {
+      "commits_available": 60,
+      "head_commit": "018b91390e74732e9e40f8d356887b8d06461886",
+      "primary_language": "go",
+      "repository": "zap",
+      "source_files": 143
+    }
+  ],
+  "schema_version": 1
+}

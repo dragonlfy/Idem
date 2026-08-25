@@ -1,0 +1,73 @@
+{
+  "assumed_gpu_hour_rate_usd": 2.0,
+  "calls_per_revision": {
+    "B0": 75.82,
+    "B4": 7.21,
+    "ours": 3.73
+  },
+  "revisions_per_day": 50.0,
+  "rows": [
+    {
+      "B0_gpu_hours_per_day": 20.66,
+      "B4_gpu_hours_per_day": 1.96,
+      "assumed_usd_saved_vs_B0_per_day": 39.29,
+      "assumed_usd_saved_vs_B4_per_day": 1.9,
+      "billions": 0.8,
+      "gpu_hours_saved_vs_B0_per_day": 19.64,
+      "gpu_hours_saved_vs_B4_per_day": 0.95,
+      "hit_output_cap_rate": 0.7722,
+      "measured_gpu_seconds_per_call": 19.62,
+      "measured_prompts": 439,
+      "model": "Qwen3.5-0.8B",
+      "ours_gpu_hours_per_day": 1.02,
+      "valid_json_rate": 0.1959
+    },
+    {
+      "B0_gpu_hours_per_day": 20.94,
+      "B4_gpu_hours_per_day": 1.99,
+      "assumed_usd_saved_vs_B0_per_day": 39.82,
+      "assumed_usd_saved_vs_B4_per_day": 1.92,
+      "billions": 2.0,
+      "gpu_hours_saved_vs_B0_per_day": 19.91,
+      "gpu_hours_saved_vs_B4_per_day": 0.96,
+      "hit_output_cap_rate": 0.7267,
+      "measured_gpu_seconds_per_call": 19.886,
+      "measured_prompts": 439,
+      "model": "Qwen3.5-2B",
+      "ours_gpu_hours_per_day": 1.03,
+      "valid_json_rate": 0.2688
+    },
+    {
+      "B0_gpu_hours_per_day": 13.56,
+      "B4_gpu_hours_per_day": 1.29,
+      "assumed_usd_saved_vs_B0_per_day": 25.79,
+      "assumed_usd_saved_vs_B4_per_day": 1.24,
+      "billions": 4.0,
+      "gpu_hours_saved_vs_B0_per_day": 12.89,
+      "gpu_hours_saved_vs_B4_per_day": 0.62,
+      "hit_output_cap_rate": 0.1002,
+      "measured_gpu_seconds_per_call": 12.879,
+      "measured_prompts": 439,
+      "model": "Qwen3.5-4B",
+      "ours_gpu_hours_per_day": 0.67,
+      "valid_json_rate": 0.8633
+    },
+    {
+      "B0_gpu_hours_per_day": 11.56,
+      "B4_gpu_hours_per_day": 1.1,
+      "assumed_usd_saved_vs_B0_per_day": 21.97,
+      "assumed_usd_saved_vs_B4_per_day": 1.06,
+      "billions": 9.0,
+      "gpu_hours_saved_vs_B0_per_day": 10.99,
+      "gpu_hours_saved_vs_B4_per_day": 0.53,
+      "hit_output_cap_rate": 0.0088,
+      "measured_gpu_seconds_per_call": 10.973,
+      "measured_prompts": 1359,
+      "model": "Qwen3.5-9B",
+      "ours_gpu_hours_per_day": 0.57,
+      "valid_json_rate": 0.9124
+    }
+  ],
+  "schema_version": 1,
+  "summary": "At 50 revisions a day and the measured 11.0 GPU-seconds per call at 9B, recomputing everything costs 11.6 GPU-hours a day, dependency-triggered refresh 1.1, and the two deterministic layers 0.6 -- 11.0 GPU-hours a day saved against full recomputation and 0.5 against dependency-triggered refresh, with zero staleness in both cases. The call counts are model-independent because both layers decide from prompt bytes rather than model output, so only the price per call moves with scale; currency figures in the table apply an assumed $2.00/GPU-hour that this paper does not measure. A second reading of the same measurements closes the obvious escape route. Cost per call is not monotone in model size: on the identical prompt set and instance count, 0.8B costs 19.6 GPU-seconds per call against 12.9 at 4B, because a model that cannot hold the output contract runs to the token cap instead of stopping (77% of calls against 10%) while returning valid JSON only 20% of the time. Downgrading the model is therefore not an alternative to reusing calls -- here it costs more per call and delivers less."
+}

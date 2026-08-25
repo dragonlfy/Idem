@@ -1,0 +1,65 @@
+{
+  "completed_at_utc": "2026-08-15T09:47:18.387213+00:00",
+  "devices": [
+    "0",
+    "1",
+    "2",
+    "3"
+  ],
+  "models": [
+    {
+      "billions": 0.8,
+      "excluded_invalid_json": 282,
+      "excluded_repaired": 0,
+      "gpu_hours": 2.393,
+      "gpu_seconds": 8613.3,
+      "model": "Qwen3.5-0.8B",
+      "null_pairs": 38,
+      "stability": 0.368421,
+      "stability_ci95": [
+        0.23384,
+        0.527163
+      ],
+      "stable": 14,
+      "valid_json_rate": 0.1959,
+      "wall_seconds": 2463.2
+    },
+    {
+      "billions": 2.0,
+      "excluded_invalid_json": 271,
+      "excluded_repaired": 4,
+      "gpu_hours": 2.425,
+      "gpu_seconds": 8729.9,
+      "model": "Qwen3.5-2B",
+      "null_pairs": 45,
+      "stability": 0.444444,
+      "stability_ci95": [
+        0.309387,
+        0.588241
+      ],
+      "stable": 20,
+      "valid_json_rate": 0.268793,
+      "wall_seconds": 2528.9
+    },
+    {
+      "billions": 4.0,
+      "excluded_invalid_json": 79,
+      "excluded_repaired": 70,
+      "gpu_hours": 1.605,
+      "gpu_seconds": 5776.5,
+      "model": "Qwen3.5-4B",
+      "null_pairs": 171,
+      "stability": 0.578947,
+      "stability_ci95": [
+        0.504007,
+        0.650418
+      ],
+      "stable": 99,
+      "valid_json_rate": 0.863326,
+      "wall_seconds": 1733.4
+    }
+  ],
+  "null_perturbation": "consistent rename of one function-local variable",
+  "projection": "P5_static_deps",
+  "schema_version": 1
+}

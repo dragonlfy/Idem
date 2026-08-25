@@ -1,0 +1,69 @@
+{
+  "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+  "max_length": 512,
+  "median_substantive_similarity": 1.0,
+  "pairs": 610,
+  "pooling": "mean",
+  "rows": [
+    {
+      "false_hit_rate_of_all": 0.4377,
+      "false_hits": 267,
+      "hit_rate": 1.0,
+      "hits": 610,
+      "precision": 0.5623,
+      "threshold": 0.9
+    },
+    {
+      "false_hit_rate_of_all": 0.4377,
+      "false_hits": 267,
+      "hit_rate": 0.9984,
+      "hits": 609,
+      "precision": 0.5616,
+      "threshold": 0.95
+    },
+    {
+      "false_hit_rate_of_all": 0.423,
+      "false_hits": 258,
+      "hit_rate": 0.982,
+      "hits": 599,
+      "precision": 0.5693,
+      "threshold": 0.98
+    },
+    {
+      "false_hit_rate_of_all": 0.4148,
+      "false_hits": 253,
+      "hit_rate": 0.9672,
+      "hits": 590,
+      "precision": 0.5712,
+      "threshold": 0.99
+    },
+    {
+      "false_hit_rate_of_all": 0.4098,
+      "false_hits": 250,
+      "hit_rate": 0.9377,
+      "hits": 572,
+      "precision": 0.5629,
+      "threshold": 0.995
+    },
+    {
+      "false_hit_rate_of_all": 0.3787,
+      "false_hits": 231,
+      "hit_rate": 0.8689,
+      "hits": 530,
+      "precision": 0.5642,
+      "threshold": 0.999
+    },
+    {
+      "false_hit_rate_of_all": 0.2377,
+      "false_hits": 145,
+      "hit_rate": 0.5443,
+      "hits": 332,
+      "precision": 0.5633,
+      "threshold": 1.0
+    }
+  ],
+  "schema_version": 1,
+  "substantive_decision_changed": 189,
+  "substantive_pairs": 367,
+  "summary": "Run on our own workload with ground truth available, a semantic cache faces a population in which a real edit and its predecessor are near neighbours: the median cosine similarity between the prompts before and after a substantive edit is 1.0000, while 189 of 367 such edits do change the decision. No threshold separates them. At the best operating point retaining at least a fifth of the traffic (0.99), precision is 0.571 on 590 hits; admitting the edits that matter is the same act as admitting the edits that do not. This is the retrieval-side view of the bound in this section: the difficulty is not the encoder but that the decision boundary does not lie along prompt similarity."
+}

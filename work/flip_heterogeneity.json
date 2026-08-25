@@ -1,0 +1,84 @@
+{
+  "best_stratum": {
+    "n": 91,
+    "stability": 0.8351648351648352,
+    "stratum": "size_bucket",
+    "value": "small"
+  },
+  "pairs": 243,
+  "pooled_stability": 0.679,
+  "schema_version": 1,
+  "strata": [
+    {
+      "ci95": [
+        0.4999,
+        0.6768
+      ],
+      "n": 115,
+      "stability": 0.5913,
+      "stratum": "repository",
+      "value": "click"
+    },
+    {
+      "ci95": [
+        0.6768,
+        0.8238
+      ],
+      "n": 128,
+      "stability": 0.7578,
+      "stratum": "repository",
+      "value": "requests"
+    },
+    {
+      "ci95": [
+        0.6179,
+        0.7345
+      ],
+      "n": 243,
+      "stability": 0.679,
+      "stratum": "language",
+      "value": "python"
+    },
+    {
+      "ci95": [
+        0.506,
+        0.6608
+      ],
+      "n": 152,
+      "stability": 0.5855,
+      "stratum": "size_bucket",
+      "value": "medium"
+    },
+    {
+      "ci95": [
+        0.7457,
+        0.8975
+      ],
+      "n": 91,
+      "stability": 0.8352,
+      "stratum": "size_bucket",
+      "value": "small"
+    },
+    {
+      "ci95": [
+        0.4222,
+        0.7363
+      ],
+      "n": 34,
+      "stability": 0.5882,
+      "stratum": "rename_position",
+      "value": "first"
+    },
+    {
+      "ci95": [
+        0.6283,
+        0.7523
+      ],
+      "n": 209,
+      "stability": 0.6938,
+      "stratum": "rename_position",
+      "value": "later"
+    }
+  ],
+  "summary": "Pooled decision stability on null perturbations is 0.679 over 243 pairs. Across 7 strata of at least 15 pairs -- by repository, language, prompt size and rename position -- stability ranges 0.586 to 0.835, a spread of 0.250. The steadiest stratum an oracle could select is size_bucket=small at 0.835 (n=91), so even a selector that restricted itself perfectly to the easiest identifiable subpopulation would face a label noise floor of 0.165 there. The bound is therefore not an artefact of pooling heterogeneous groups."
+}

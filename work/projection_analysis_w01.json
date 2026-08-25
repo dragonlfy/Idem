@@ -1,0 +1,554 @@
+{
+  "excluded_pairs": {
+    "invalid_json": 98,
+    "missing": 0,
+    "repaired": 52
+  },
+  "f4_curves": {
+    "P0_full": [
+      {
+        "call_reduction_vs_b4": 1.4225,
+        "f4_calls_per_candidate": 0.702997,
+        "skip_rate": 0.297003,
+        "stale_artifacts": 0.0,
+        "staleness_budget": 0.0
+      },
+      {
+        "call_reduction_vs_b4": 1.443,
+        "f4_calls_per_candidate": 0.692997,
+        "skip_rate": 0.307003,
+        "stale_artifacts": 3.67,
+        "staleness_budget": 0.01
+      },
+      {
+        "call_reduction_vs_b4": 1.5314,
+        "f4_calls_per_candidate": 0.652997,
+        "skip_rate": 0.347003,
+        "stale_artifacts": 18.35,
+        "staleness_budget": 0.05
+      },
+      {
+        "call_reduction_vs_b4": 1.6584,
+        "f4_calls_per_candidate": 0.602997,
+        "skip_rate": 0.397003,
+        "stale_artifacts": 36.7,
+        "staleness_budget": 0.1
+      },
+      {
+        "call_reduction_vs_b4": 1.9881,
+        "f4_calls_per_candidate": 0.502997,
+        "skip_rate": 0.497003,
+        "stale_artifacts": 73.4,
+        "staleness_budget": 0.2
+      }
+    ],
+    "P1_rubric": [
+      {
+        "call_reduction_vs_b4": 1.4563,
+        "f4_calls_per_candidate": 0.686649,
+        "skip_rate": 0.313351,
+        "stale_artifacts": 0.0,
+        "staleness_budget": 0.0
+      },
+      {
+        "call_reduction_vs_b4": 1.4779,
+        "f4_calls_per_candidate": 0.676649,
+        "skip_rate": 0.323351,
+        "stale_artifacts": 3.67,
+        "staleness_budget": 0.01
+      },
+      {
+        "call_reduction_vs_b4": 1.5707,
+        "f4_calls_per_candidate": 0.636649,
+        "skip_rate": 0.363351,
+        "stale_artifacts": 18.35,
+        "staleness_budget": 0.05
+      },
+      {
+        "call_reduction_vs_b4": 1.7046,
+        "f4_calls_per_candidate": 0.586649,
+        "skip_rate": 0.413351,
+        "stale_artifacts": 36.7,
+        "staleness_budget": 0.1
+      },
+      {
+        "call_reduction_vs_b4": 2.0549,
+        "f4_calls_per_candidate": 0.486649,
+        "skip_rate": 0.513351,
+        "stale_artifacts": 73.4,
+        "staleness_budget": 0.2
+      }
+    ],
+    "P2_normalized_sets": [
+      {
+        "call_reduction_vs_b4": 1.4563,
+        "f4_calls_per_candidate": 0.686649,
+        "skip_rate": 0.313351,
+        "stale_artifacts": 0.0,
+        "staleness_budget": 0.0
+      },
+      {
+        "call_reduction_vs_b4": 1.4779,
+        "f4_calls_per_candidate": 0.676649,
+        "skip_rate": 0.323351,
+        "stale_artifacts": 3.67,
+        "staleness_budget": 0.01
+      },
+      {
+        "call_reduction_vs_b4": 1.5707,
+        "f4_calls_per_candidate": 0.636649,
+        "skip_rate": 0.363351,
+        "stale_artifacts": 18.35,
+        "staleness_budget": 0.05
+      },
+      {
+        "call_reduction_vs_b4": 1.7046,
+        "f4_calls_per_candidate": 0.586649,
+        "skip_rate": 0.413351,
+        "stale_artifacts": 36.7,
+        "staleness_budget": 0.1
+      },
+      {
+        "call_reduction_vs_b4": 2.0549,
+        "f4_calls_per_candidate": 0.486649,
+        "skip_rate": 0.513351,
+        "stale_artifacts": 73.4,
+        "staleness_budget": 0.2
+      }
+    ],
+    "P3_plus_side_effects": [
+      {
+        "call_reduction_vs_b4": 1.4563,
+        "f4_calls_per_candidate": 0.686649,
+        "skip_rate": 0.313351,
+        "stale_artifacts": 0.0,
+        "staleness_budget": 0.0
+      },
+      {
+        "call_reduction_vs_b4": 1.4779,
+        "f4_calls_per_candidate": 0.676649,
+        "skip_rate": 0.323351,
+        "stale_artifacts": 3.67,
+        "staleness_budget": 0.01
+      },
+      {
+        "call_reduction_vs_b4": 1.5707,
+        "f4_calls_per_candidate": 0.636649,
+        "skip_rate": 0.363351,
+        "stale_artifacts": 18.35,
+        "staleness_budget": 0.05
+      },
+      {
+        "call_reduction_vs_b4": 1.7046,
+        "f4_calls_per_candidate": 0.586649,
+        "skip_rate": 0.413351,
+        "stale_artifacts": 36.7,
+        "staleness_budget": 0.1
+      },
+      {
+        "call_reduction_vs_b4": 2.0549,
+        "f4_calls_per_candidate": 0.486649,
+        "skip_rate": 0.513351,
+        "stale_artifacts": 73.4,
+        "staleness_budget": 0.2
+      }
+    ],
+    "P4_surface_only": [
+      {
+        "call_reduction_vs_b4": 1.7902,
+        "f4_calls_per_candidate": 0.558583,
+        "skip_rate": 0.441417,
+        "stale_artifacts": 0.0,
+        "staleness_budget": 0.0
+      },
+      {
+        "call_reduction_vs_b4": 1.8229,
+        "f4_calls_per_candidate": 0.548583,
+        "skip_rate": 0.451417,
+        "stale_artifacts": 3.67,
+        "staleness_budget": 0.01
+      },
+      {
+        "call_reduction_vs_b4": 1.9662,
+        "f4_calls_per_candidate": 0.508583,
+        "skip_rate": 0.491417,
+        "stale_artifacts": 18.35,
+        "staleness_budget": 0.05
+      },
+      {
+        "call_reduction_vs_b4": 2.1806,
+        "f4_calls_per_candidate": 0.458583,
+        "skip_rate": 0.541417,
+        "stale_artifacts": 36.7,
+        "staleness_budget": 0.1
+      },
+      {
+        "call_reduction_vs_b4": 2.7888,
+        "f4_calls_per_candidate": 0.358583,
+        "skip_rate": 0.641417,
+        "stale_artifacts": 73.4,
+        "staleness_budget": 0.2
+      }
+    ],
+    "P5_static_deps": [
+      {
+        "call_reduction_vs_b4": 1.9418,
+        "f4_calls_per_candidate": 0.514986,
+        "skip_rate": 0.485014,
+        "stale_artifacts": 0.0,
+        "staleness_budget": 0.0
+      },
+      {
+        "call_reduction_vs_b4": 1.9803,
+        "f4_calls_per_candidate": 0.504986,
+        "skip_rate": 0.495014,
+        "stale_artifacts": 3.67,
+        "staleness_budget": 0.01
+      },
+      {
+        "call_reduction_vs_b4": 2.1506,
+        "f4_calls_per_candidate": 0.464986,
+        "skip_rate": 0.535014,
+        "stale_artifacts": 18.35,
+        "staleness_budget": 0.05
+      },
+      {
+        "call_reduction_vs_b4": 2.4097,
+        "f4_calls_per_candidate": 0.414986,
+        "skip_rate": 0.585014,
+        "stale_artifacts": 36.7,
+        "staleness_budget": 0.1
+      },
+      {
+        "call_reduction_vs_b4": 3.1747,
+        "f4_calls_per_candidate": 0.314986,
+        "skip_rate": 0.685014,
+        "stale_artifacts": 73.4,
+        "staleness_budget": 0.2
+      }
+    ],
+    "P6_symbols_and_effects": [
+      {
+        "call_reduction_vs_b4": 2.9597,
+        "f4_calls_per_candidate": 0.337875,
+        "skip_rate": 0.662125,
+        "stale_artifacts": 0.0,
+        "staleness_budget": 0.0
+      },
+      {
+        "call_reduction_vs_b4": 3.0499,
+        "f4_calls_per_candidate": 0.327875,
+        "skip_rate": 0.672125,
+        "stale_artifacts": 3.67,
+        "staleness_budget": 0.01
+      },
+      {
+        "call_reduction_vs_b4": 3.4737,
+        "f4_calls_per_candidate": 0.287875,
+        "skip_rate": 0.712125,
+        "stale_artifacts": 18.35,
+        "staleness_budget": 0.05
+      },
+      {
+        "call_reduction_vs_b4": 4.2039,
+        "f4_calls_per_candidate": 0.237875,
+        "skip_rate": 0.762125,
+        "stale_artifacts": 36.7,
+        "staleness_budget": 0.1
+      },
+      {
+        "call_reduction_vs_b4": 7.2529,
+        "f4_calls_per_candidate": 0.137875,
+        "skip_rate": 0.862125,
+        "stale_artifacts": 73.4,
+        "staleness_budget": 0.2
+      }
+    ]
+  },
+  "field_instability_on_null_changes": {
+    "branch_points": {
+      "changed": 76,
+      "instability": 0.312757,
+      "instability_ci95": [
+        0.257761,
+        0.373582
+      ],
+      "null_pairs": 243
+    },
+    "complexity": {
+      "changed": 30,
+      "instability": 0.123457,
+      "instability_ci95": [
+        0.087862,
+        0.170772
+      ],
+      "null_pairs": 243
+    },
+    "exported_symbols": {
+      "changed": 38,
+      "instability": 0.156379,
+      "instability_ci95": [
+        0.1161,
+        0.207352
+      ],
+      "null_pairs": 243
+    },
+    "external_dependencies": {
+      "changed": 77,
+      "instability": 0.316872,
+      "instability_ci95": [
+        0.261611,
+        0.377834
+      ],
+      "null_pairs": 243
+    },
+    "has_external_side_effects": {
+      "changed": 16,
+      "instability": 0.065844,
+      "instability_ci95": [
+        0.040932,
+        0.104269
+      ],
+      "null_pairs": 243
+    },
+    "purpose": {
+      "changed": 115,
+      "instability": 0.473251,
+      "instability_ci95": [
+        0.411379,
+        0.535955
+      ],
+      "null_pairs": 243
+    },
+    "responsibility_band": {
+      "changed": 32,
+      "instability": 0.131687,
+      "instability_ci95": [
+        0.094847,
+        0.179992
+      ],
+      "null_pairs": 243
+    },
+    "statements": {
+      "changed": 102,
+      "instability": 0.419753,
+      "instability_ci95": [
+        0.359422,
+        0.482582
+      ],
+      "null_pairs": 243
+    }
+  },
+  "gate": {
+    "definition": "call_reduction_vs_b4 at 5% staleness",
+    "passes": false,
+    "threshold": 2.0,
+    "value": 1.5314
+  },
+  "information_floor": 0.702997,
+  "projections": {
+    "P0_full": {
+      "combined_information": 0.702997,
+      "combined_information_ci95": [
+        0.65434,
+        0.747449
+      ],
+      "combined_pairs": 367,
+      "decision_saving_rate": 0.297003,
+      "decision_saving_rate_ci95": [
+        0.252551,
+        0.34566
+      ],
+      "delegates_dependencies_to_static_analysis": false,
+      "ignored_null": 124,
+      "information": 0.702997,
+      "information_ci95": [
+        0.65434,
+        0.747449
+      ],
+      "null_pairs": 243,
+      "responded": 258,
+      "stability": 0.510288,
+      "stability_ci95": [
+        0.447765,
+        0.572491
+      ],
+      "substantive_pairs": 367
+    },
+    "P1_rubric": {
+      "combined_information": 0.686649,
+      "combined_information_ci95": [
+        0.637464,
+        0.731966
+      ],
+      "combined_pairs": 367,
+      "decision_saving_rate": 0.313351,
+      "decision_saving_rate_ci95": [
+        0.268034,
+        0.362536
+      ],
+      "delegates_dependencies_to_static_analysis": false,
+      "ignored_null": 130,
+      "information": 0.686649,
+      "information_ci95": [
+        0.637464,
+        0.731966
+      ],
+      "null_pairs": 243,
+      "responded": 252,
+      "stability": 0.534979,
+      "stability_ci95": [
+        0.47221,
+        0.596661
+      ],
+      "substantive_pairs": 367
+    },
+    "P2_normalized_sets": {
+      "combined_information": 0.686649,
+      "combined_information_ci95": [
+        0.637464,
+        0.731966
+      ],
+      "combined_pairs": 367,
+      "decision_saving_rate": 0.313351,
+      "decision_saving_rate_ci95": [
+        0.268034,
+        0.362536
+      ],
+      "delegates_dependencies_to_static_analysis": false,
+      "ignored_null": 130,
+      "information": 0.686649,
+      "information_ci95": [
+        0.637464,
+        0.731966
+      ],
+      "null_pairs": 243,
+      "responded": 252,
+      "stability": 0.534979,
+      "stability_ci95": [
+        0.47221,
+        0.596661
+      ],
+      "substantive_pairs": 367
+    },
+    "P3_plus_side_effects": {
+      "combined_information": 0.686649,
+      "combined_information_ci95": [
+        0.637464,
+        0.731966
+      ],
+      "combined_pairs": 367,
+      "decision_saving_rate": 0.313351,
+      "decision_saving_rate_ci95": [
+        0.268034,
+        0.362536
+      ],
+      "delegates_dependencies_to_static_analysis": false,
+      "ignored_null": 128,
+      "information": 0.686649,
+      "information_ci95": [
+        0.637464,
+        0.731966
+      ],
+      "null_pairs": 243,
+      "responded": 252,
+      "stability": 0.526749,
+      "stability_ci95": [
+        0.464045,
+        0.588621
+      ],
+      "substantive_pairs": 367
+    },
+    "P4_surface_only": {
+      "combined_information": 0.558583,
+      "combined_information_ci95": [
+        0.507433,
+        0.608519
+      ],
+      "combined_pairs": 367,
+      "decision_saving_rate": 0.441417,
+      "decision_saving_rate_ci95": [
+        0.391481,
+        0.492567
+      ],
+      "delegates_dependencies_to_static_analysis": false,
+      "ignored_null": 149,
+      "information": 0.558583,
+      "information_ci95": [
+        0.507433,
+        0.608519
+      ],
+      "null_pairs": 243,
+      "responded": 205,
+      "stability": 0.613169,
+      "stability_ci95": [
+        0.550625,
+        0.67219
+      ],
+      "substantive_pairs": 367
+    },
+    "P5_static_deps": {
+      "combined_information": 0.632153,
+      "combined_information_ci95": [
+        0.581684,
+        0.679883
+      ],
+      "combined_pairs": 367,
+      "decision_saving_rate": 0.485014,
+      "decision_saving_rate_ci95": [
+        0.434302,
+        0.536036
+      ],
+      "delegates_dependencies_to_static_analysis": true,
+      "ignored_null": 165,
+      "information": 0.514986,
+      "information_ci95": [
+        0.463964,
+        0.565698
+      ],
+      "null_pairs": 243,
+      "responded": 189,
+      "stability": 0.679012,
+      "stability_ci95": [
+        0.617919,
+        0.734534
+      ],
+      "substantive_pairs": 367
+    },
+    "P6_symbols_and_effects": {
+      "combined_information": 0.493188,
+      "combined_information_ci95": [
+        0.442373,
+        0.544144
+      ],
+      "combined_pairs": 367,
+      "decision_saving_rate": 0.662125,
+      "decision_saving_rate_ci95": [
+        0.612276,
+        0.708616
+      ],
+      "delegates_dependencies_to_static_analysis": true,
+      "ignored_null": 198,
+      "information": 0.337875,
+      "information_ci95": [
+        0.291384,
+        0.387724
+      ],
+      "null_pairs": 243,
+      "responded": 124,
+      "stability": 0.814815,
+      "stability_ci95": [
+        0.761209,
+        0.858622
+      ],
+      "substantive_pairs": 367
+    }
+  },
+  "schema_version": 1,
+  "selected_projection": "P0_full",
+  "selection_rule": "highest saving ceiling among projections whose combined detection rate (projection change OR static import change) is at least P0's; this refuses to buy stability by detecting fewer real edits",
+  "usable_pairs": {
+    "null_rename": 243,
+    "substantive": 367
+  }
+}

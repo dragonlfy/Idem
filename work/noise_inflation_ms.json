@@ -1,0 +1,78 @@
+{
+  "dynamic": {
+    "calls": {
+      "C1": 29,
+      "C2": 14,
+      "C3": 12
+    },
+    "calls_per_revision": 2.619,
+    "per_revision": [
+      11,
+      4,
+      0,
+      7,
+      3,
+      0,
+      0,
+      0,
+      7,
+      3,
+      5,
+      3,
+      0,
+      0,
+      0,
+      3,
+      0,
+      3,
+      3,
+      3,
+      0
+    ],
+    "regime": "dynamic",
+    "revisions": 21,
+    "steady_state_per_revision": 2.2,
+    "total_calls": 55,
+    "wall_seconds": 256.2
+  },
+  "inflation": 1.0732,
+  "per_request": {
+    "calls": {
+      "C1": 29,
+      "C2": 14,
+      "C3": 9
+    },
+    "calls_per_revision": 2.476,
+    "per_revision": [
+      11,
+      3,
+      0,
+      7,
+      3,
+      0,
+      0,
+      0,
+      6,
+      3,
+      5,
+      2,
+      0,
+      0,
+      0,
+      3,
+      0,
+      3,
+      3,
+      3,
+      0
+    ],
+    "regime": "per_request",
+    "revisions": 21,
+    "steady_state_per_revision": 2.05,
+    "total_calls": 52,
+    "wall_seconds": 258.4
+  },
+  "repository": "ms",
+  "schema_version": 1,
+  "summary": "Running the maintained pipeline on ms for 21 revisions, with parents reading their children's actual outputs: under a composition-invariant batch shape the store settles at 2.05 calls per revision, and under the engine's own batching at 2.2 --- an inflation of 1.07x. The extra calls are not staleness and not error: they are artifacts recomputed because a child's output moved when nothing about its input did. This, rather than disagreement with an arbitrary re-draw, is what nondeterminism costs a maintenance layer."
+}

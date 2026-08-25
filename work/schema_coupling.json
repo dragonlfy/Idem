@@ -1,0 +1,30 @@
+{
+  "rows": [
+    {
+      "calls_per_revision": 3.732,
+      "coupling": "self",
+      "measured": true,
+      "reduction_vs_B4": 1.931,
+      "revisions": 400,
+      "saving_vs_B0": 0.95077
+    },
+    {
+      "calls_per_revision": 5.345,
+      "coupling": "imports_content",
+      "measured": true,
+      "reduction_vs_B4": 1.3485,
+      "revisions": 400,
+      "saving_vs_B0": 0.929502
+    },
+    {
+      "calls_per_revision": 7.207,
+      "coupling": "imports_artifact",
+      "measured": false,
+      "reduction_vs_B4": 1.0,
+      "revisions": 400,
+      "saving_vs_B0": 0.904936
+    }
+  ],
+  "schema_version": 1,
+  "summary": "Coupling in the artifact schema, not luck, sets the size of the advantage. With a file artifact reading only its own file the two layers reach 1.93x against dependency-triggered refresh; adding one hop -- the normalized content digests of directly imported files -- drops it to 1.35x (5.34 calls per revision against 3.73); and coupling to imported *artifacts* rather than their content is not measured because it is provably 1.00x: the change then propagates transitively, so a prompt differs exactly when some transitively imported file differs, which is the set dependency-triggered refresh already recomputes. The claim is therefore a design rule with a proof at one end -- what you can prune is what your prompts do not read -- and it explains the ops-lite case study, where a service's prompt reads precisely the evidence that changed and the reduction is exactly 1.00x."
+}

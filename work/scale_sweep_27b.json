@@ -1,0 +1,31 @@
+{
+  "completed_at_utc": "2026-08-16T13:59:58.318150+00:00",
+  "devices": [
+    "4",
+    "5",
+    "6",
+    "7"
+  ],
+  "models": [
+    {
+      "billions": 27.0,
+      "excluded_invalid_json": 0,
+      "excluded_repaired": 0,
+      "gpu_hours": 1.122,
+      "gpu_seconds": 4040.6,
+      "model": "Qwen3.5-27B",
+      "null_pairs": 200,
+      "stability": 0.7,
+      "stability_ci95": [
+        0.633208,
+        0.759254
+      ],
+      "stable": 140,
+      "valid_json_rate": 1.0,
+      "wall_seconds": 1229.8
+    }
+  ],
+  "null_perturbation": "consistent rename of one function-local variable",
+  "projection": "P5_static_deps",
+  "schema_version": 1
+}

@@ -1,0 +1,113 @@
+{
+  "breakeven_revisions_per_upgrade_calls": 1.0518,
+  "breakeven_revisions_per_upgrade_wallclock": 1.6779,
+  "closed_form": "eager: m + A/n   lazy: m + rho*A/n   pinned: m   (A=75.82 artifacts per repository-revision, m=3.732 maintenance calls, rho=0.25 the fraction a reader touches, n revisions per model version); wall-clock multiplies calls by the per-call cost of the chosen batching regime",
+  "rows": [
+    {
+      "B0_calls_per_revision": 75.817,
+      "eager_call_speedup": 0.95,
+      "eager_calls_per_revision": 79.549,
+      "eager_wallclock_speedup_invariant": 0.61,
+      "lazy_call_speedup": 3.34,
+      "lazy_calls_per_revision": 22.686,
+      "lazy_wallclock_speedup_invariant": 2.16,
+      "pinned_call_speedup": 20.32,
+      "pinned_calls_per_revision": 3.732,
+      "pinned_wallclock_speedup_invariant": 13.11,
+      "revisions_between_upgrades": 1
+    },
+    {
+      "B0_calls_per_revision": 75.817,
+      "eager_call_speedup": 1.82,
+      "eager_calls_per_revision": 41.64,
+      "eager_wallclock_speedup_invariant": 1.17,
+      "lazy_call_speedup": 5.74,
+      "lazy_calls_per_revision": 13.209,
+      "lazy_wallclock_speedup_invariant": 3.7,
+      "pinned_call_speedup": 20.32,
+      "pinned_calls_per_revision": 3.732,
+      "pinned_wallclock_speedup_invariant": 13.11,
+      "revisions_between_upgrades": 2
+    },
+    {
+      "B0_calls_per_revision": 75.817,
+      "eager_call_speedup": 4.01,
+      "eager_calls_per_revision": 18.895,
+      "eager_wallclock_speedup_invariant": 2.59,
+      "lazy_call_speedup": 10.08,
+      "lazy_calls_per_revision": 7.523,
+      "lazy_wallclock_speedup_invariant": 6.5,
+      "pinned_call_speedup": 20.32,
+      "pinned_calls_per_revision": 3.732,
+      "pinned_wallclock_speedup_invariant": 13.11,
+      "revisions_between_upgrades": 5
+    },
+    {
+      "B0_calls_per_revision": 75.817,
+      "eager_call_speedup": 7.93,
+      "eager_calls_per_revision": 9.564,
+      "eager_wallclock_speedup_invariant": 5.11,
+      "lazy_call_speedup": 14.61,
+      "lazy_calls_per_revision": 5.19,
+      "lazy_wallclock_speedup_invariant": 9.43,
+      "pinned_call_speedup": 20.32,
+      "pinned_calls_per_revision": 3.732,
+      "pinned_wallclock_speedup_invariant": 13.11,
+      "revisions_between_upgrades": 13
+    },
+    {
+      "B0_calls_per_revision": 75.817,
+      "eager_call_speedup": 12.11,
+      "eager_calls_per_revision": 6.259,
+      "eager_wallclock_speedup_invariant": 7.82,
+      "lazy_call_speedup": 17.37,
+      "lazy_calls_per_revision": 4.364,
+      "lazy_wallclock_speedup_invariant": 11.21,
+      "pinned_call_speedup": 20.32,
+      "pinned_calls_per_revision": 3.732,
+      "pinned_wallclock_speedup_invariant": 13.11,
+      "revisions_between_upgrades": 30
+    },
+    {
+      "B0_calls_per_revision": 75.817,
+      "eager_call_speedup": 16.57,
+      "eager_calls_per_revision": 4.574,
+      "eager_wallclock_speedup_invariant": 10.69,
+      "lazy_call_speedup": 19.23,
+      "lazy_calls_per_revision": 3.943,
+      "lazy_wallclock_speedup_invariant": 12.41,
+      "pinned_call_speedup": 20.32,
+      "pinned_calls_per_revision": 3.732,
+      "pinned_wallclock_speedup_invariant": 13.11,
+      "revisions_between_upgrades": 90
+    },
+    {
+      "B0_calls_per_revision": 75.817,
+      "eager_call_speedup": 19.24,
+      "eager_calls_per_revision": 3.94,
+      "eager_wallclock_speedup_invariant": 12.42,
+      "lazy_call_speedup": 20.04,
+      "lazy_calls_per_revision": 3.784,
+      "lazy_wallclock_speedup_invariant": 12.93,
+      "pinned_call_speedup": 20.32,
+      "pinned_calls_per_revision": 3.732,
+      "pinned_wallclock_speedup_invariant": 13.11,
+      "revisions_between_upgrades": 365
+    },
+    {
+      "B0_calls_per_revision": 75.817,
+      "eager_call_speedup": 20.22,
+      "eager_calls_per_revision": 3.749,
+      "eager_wallclock_speedup_invariant": 13.05,
+      "lazy_call_speedup": 20.29,
+      "lazy_calls_per_revision": 3.736,
+      "lazy_wallclock_speedup_invariant": 13.09,
+      "pinned_call_speedup": 20.32,
+      "pinned_calls_per_revision": 3.732,
+      "pinned_wallclock_speedup_invariant": 13.11,
+      "revisions_between_upgrades": 4500
+    }
+  ],
+  "schema_version": 1,
+  "summary": "Because the model revision belongs in the fingerprint, an upgrade invalidates the whole store, and the saving must be amortised over the revisions between upgrades. Eagerly recomputing on upgrade, a store that sees 90 revisions per model version keeps 16.6x of the call saving and 10.7x in wall-clock under batch-invariant kernels; at 13 revisions per version that falls to 7.9x and 5.1x. Maintenance stops paying entirely below 1.05 revisions per upgrade on calls and 1.68 on wall-clock. Lazy migration --- invalidate on upgrade but refresh only what is read --- recovers most of the gap at the cost of a store whose values span two model versions, which is the freshness/cost trade-off a deployment has to make explicitly rather than by default."
+}

@@ -1,0 +1,18 @@
+{
+  "alone_seconds": 146.8,
+  "batch_invariant": true,
+  "batched_prompts_per_second": 3.4591,
+  "batched_seconds": 6.94,
+  "decision_comparable": 24,
+  "decision_identical": 24,
+  "decision_identical_rate": 1.0,
+  "prompts": 24,
+  "schema_version": 1,
+  "speedup_of_batching": 21.159,
+  "text_ci95": [
+    0.862019,
+    1.0
+  ],
+  "text_identical": 24,
+  "text_identical_rate": 1.0
+}

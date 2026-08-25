@@ -1,0 +1,30 @@
+{
+  "calls": 400,
+  "confounds": [
+    "generation 3.5->3.8",
+    "BF16->FP8",
+    "Transformers->vLLM"
+  ],
+  "endpoint": "<redacted>",
+  "excluded_invalid_json_pairs": 7,
+  "hit_output_cap_calls": 6,
+  "issued_serially": true,
+  "model": "Qwen3.8-27B-FP8",
+  "pair_valid_json_rate": 0.965,
+  "pairs_attempted": 200,
+  "pairs_comparable": 193,
+  "reference_controlled_curve": {
+    "27B_predicted_from_fit": 0.828,
+    "9B_measured": 0.679
+  },
+  "schema_version": 1,
+  "stability": 0.8341968911917098,
+  "stability_ci95": [
+    0.775312,
+    0.880038
+  ],
+  "stable": 161,
+  "summary": "Qwen3.8-27B-FP8 on a served vLLM endpoint, requests issued strictly serially, 193 comparable null-perturbation pairs of the 200 attempted: decision stability 0.834 (95% CI 0.775-0.880), pair-level valid JSON 96.5%. The controlled Qwen3.5 BF16 curve measures 0.679 at 9B and its log-linear fit predicts 0.828 at 27B. This point differs from that curve in generation, quantization and serving stack, so it cannot join it; the confounds do have known signs, though -- a newer generation should help and FP8 should hurt slightly -- which makes the test one-sided. Verdict: consistent with the trend (corroborating only, confounded).",
+  "unique_prompts": 250,
+  "wall_seconds": 536.1
+}

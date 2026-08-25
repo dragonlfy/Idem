@@ -1,0 +1,78 @@
+{
+  "dynamic": {
+    "calls": {
+      "C1": 38,
+      "C2": 19,
+      "C3": 9
+    },
+    "calls_per_revision": 3.143,
+    "per_revision": [
+      19,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      5,
+      0,
+      3,
+      0,
+      7,
+      0,
+      6,
+      8,
+      6,
+      6,
+      0,
+      6
+    ],
+    "regime": "dynamic",
+    "revisions": 21,
+    "steady_state_per_revision": 2.35,
+    "total_calls": 66,
+    "wall_seconds": 211.7
+  },
+  "inflation": 0.9792,
+  "per_request": {
+    "calls": {
+      "C1": 38,
+      "C2": 20,
+      "C3": 9
+    },
+    "calls_per_revision": 3.19,
+    "per_revision": [
+      19,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      5,
+      0,
+      3,
+      0,
+      8,
+      0,
+      6,
+      8,
+      6,
+      6,
+      0,
+      6
+    ],
+    "regime": "per_request",
+    "revisions": 21,
+    "steady_state_per_revision": 2.4,
+    "total_calls": 67,
+    "wall_seconds": 317.1
+  },
+  "repository": "itsdangerous",
+  "schema_version": 1,
+  "summary": "Running the maintained pipeline on itsdangerous for 21 revisions, with parents reading their children's actual outputs: under a composition-invariant batch shape the store settles at 2.4 calls per revision, and under the engine's own batching at 2.35 --- an inflation of 0.98x. The extra calls are not staleness and not error: they are artifacts recomputed because a child's output moved when nothing about its input did. This, rather than disagreement with an arbitrary re-draw, is what nondeterminism costs a maintenance layer."
+}

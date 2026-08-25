@@ -1,0 +1,2011 @@
+{
+  "equality_only_ms_per_revision": 415.66,
+  "graph_scoped_ms_per_revision": 155.17,
+  "model_ms_per_revision": 3302.8,
+  "ratio": 2.679,
+  "revisions": 200,
+  "rows": [
+    {
+      "artifacts": 44,
+      "changed_files": 4,
+      "equality_only_seconds": 0.50435,
+      "graph_scoped_seconds": 0.26599,
+      "ratio": 1.896,
+      "reachable": 20,
+      "repository": "requests",
+      "sha": "e50e594529"
+    },
+    {
+      "artifacts": 44,
+      "changed_files": 1,
+      "equality_only_seconds": 0.50164,
+      "graph_scoped_seconds": 0.25512,
+      "ratio": 1.966,
+      "reachable": 15,
+      "repository": "requests",
+      "sha": "1190afd14f"
+    },
+    {
+      "artifacts": 44,
+      "changed_files": 0,
+      "equality_only_seconds": 0.48297,
+      "graph_scoped_seconds": 0.08297,
+      "ratio": 5.821,
+      "reachable": 0,
+      "repository": "requests",
+      "sha": "fbd0eb3732"
+    },
+    {
+      "artifacts": 44,
+      "changed_files": 9,
+      "equality_only_seconds": 0.51171,
+      "graph_scoped_seconds": 0.2691,
+      "ratio": 1.902,
+      "reachable": 20,
+      "repository": "requests",
+      "sha": "661970d171"
+    },
+    {
+      "artifacts": 44,
+      "changed_files": 2,
+      "equality_only_seconds": 0.49022,
+      "graph_scoped_seconds": 0.39255,
+      "ratio": 1.249,
+      "reachable": 17,
+      "repository": "requests",
+      "sha": "6f205ff422"
+    },
+    {
+      "artifacts": 44,
+      "changed_files": 3,
+      "equality_only_seconds": 0.49322,
+      "graph_scoped_seconds": 0.39442,
+      "ratio": 1.251,
+      "reachable": 17,
+      "repository": "requests",
+      "sha": "6f66281a1d"
+    },
+    {
+      "artifacts": 44,
+      "changed_files": 0,
+      "equality_only_seconds": 0.48379,
+      "graph_scoped_seconds": 0.08311,
+      "ratio": 5.821,
+      "reachable": 0,
+      "repository": "requests",
+      "sha": "d64b9ad4bf"
+    },
+    {
+      "artifacts": 44,
+      "changed_files": 0,
+      "equality_only_seconds": 0.48067,
+      "graph_scoped_seconds": 0.08493,
+      "ratio": 5.659,
+      "reachable": 0,
+      "repository": "requests",
+      "sha": "74c56d5ffb"
+    },
+    {
+      "artifacts": 44,
+      "changed_files": 0,
+      "equality_only_seconds": 0.48189,
+      "graph_scoped_seconds": 0.08332,
+      "ratio": 5.784,
+      "reachable": 0,
+      "repository": "requests",
+      "sha": "d44b67eb55"
+    },
+    {
+      "artifacts": 44,
+      "changed_files": 0,
+      "equality_only_seconds": 0.48298,
+      "graph_scoped_seconds": 0.08324,
+      "ratio": 5.802,
+      "reachable": 0,
+      "repository": "requests",
+      "sha": "4ed3d1b320"
+    },
+    {
+      "artifacts": 44,
+      "changed_files": 0,
+      "equality_only_seconds": 0.48802,
+      "graph_scoped_seconds": 0.08701,
+      "ratio": 5.609,
+      "reachable": 0,
+      "repository": "requests",
+      "sha": "23953c0c87"
+    },
+    {
+      "artifacts": 44,
+      "changed_files": 0,
+      "equality_only_seconds": 0.48692,
+      "graph_scoped_seconds": 0.08316,
+      "ratio": 5.855,
+      "reachable": 0,
+      "repository": "requests",
+      "sha": "4c800e9aea"
+    },
+    {
+      "artifacts": 44,
+      "changed_files": 0,
+      "equality_only_seconds": 0.49639,
+      "graph_scoped_seconds": 0.08324,
+      "ratio": 5.963,
+      "reachable": 0,
+      "repository": "requests",
+      "sha": "d38495c906"
+    },
+    {
+      "artifacts": 44,
+      "changed_files": 0,
+      "equality_only_seconds": 0.48704,
+      "graph_scoped_seconds": 0.08329,
+      "ratio": 5.848,
+      "reachable": 0,
+      "repository": "requests",
+      "sha": "f361ead047"
+    },
+    {
+      "artifacts": 44,
+      "changed_files": 0,
+      "equality_only_seconds": 0.49052,
+      "graph_scoped_seconds": 0.08309,
+      "ratio": 5.904,
+      "reachable": 0,
+      "repository": "requests",
+      "sha": "b17c61b618"
+    },
+    {
+      "artifacts": 44,
+      "changed_files": 0,
+      "equality_only_seconds": 0.48426,
+      "graph_scoped_seconds": 0.08354,
+      "ratio": 5.796,
+      "reachable": 0,
+      "repository": "requests",
+      "sha": "69f8484704"
+    },
+    {
+      "artifacts": 44,
+      "changed_files": 0,
+      "equality_only_seconds": 0.48337,
+      "graph_scoped_seconds": 0.08335,
+      "ratio": 5.799,
+      "reachable": 0,
+      "repository": "requests",
+      "sha": "ded32878c0"
+    },
+    {
+      "artifacts": 44,
+      "changed_files": 0,
+      "equality_only_seconds": 0.48616,
+      "graph_scoped_seconds": 0.08335,
+      "ratio": 5.833,
+      "reachable": 0,
+      "repository": "requests",
+      "sha": "414f0513c3"
+    },
+    {
+      "artifacts": 44,
+      "changed_files": 0,
+      "equality_only_seconds": 0.48661,
+      "graph_scoped_seconds": 0.08324,
+      "ratio": 5.846,
+      "reachable": 0,
+      "repository": "requests",
+      "sha": "1f6589ec3a"
+    },
+    {
+      "artifacts": 44,
+      "changed_files": 0,
+      "equality_only_seconds": 0.48222,
+      "graph_scoped_seconds": 0.08302,
+      "ratio": 5.808,
+      "reachable": 0,
+      "repository": "requests",
+      "sha": "8068356288"
+    },
+    {
+      "artifacts": 93,
+      "changed_files": 1,
+      "equality_only_seconds": 1.17191,
+      "graph_scoped_seconds": 0.57148,
+      "ratio": 2.051,
+      "reachable": 19,
+      "repository": "click",
+      "sha": "b3a191bf58"
+    },
+    {
+      "artifacts": 93,
+      "changed_files": 1,
+      "equality_only_seconds": 1.16145,
+      "graph_scoped_seconds": 0.57643,
+      "ratio": 2.015,
+      "reachable": 19,
+      "repository": "click",
+      "sha": "b551fe8571"
+    },
+    {
+      "artifacts": 93,
+      "changed_files": 10,
+      "equality_only_seconds": 1.20248,
+      "graph_scoped_seconds": 0.61082,
+      "ratio": 1.969,
+      "reachable": 25,
+      "repository": "click",
+      "sha": "7a0a3447f6"
+    },
+    {
+      "artifacts": 93,
+      "changed_files": 12,
+      "equality_only_seconds": 1.17044,
+      "graph_scoped_seconds": 0.63734,
+      "ratio": 1.836,
+      "reachable": 26,
+      "repository": "click",
+      "sha": "7df2f82305"
+    },
+    {
+      "artifacts": 94,
+      "changed_files": 13,
+      "equality_only_seconds": 1.18749,
+      "graph_scoped_seconds": 0.63517,
+      "ratio": 1.87,
+      "reachable": 27,
+      "repository": "click",
+      "sha": "051725fa7e"
+    },
+    {
+      "artifacts": 94,
+      "changed_files": 2,
+      "equality_only_seconds": 1.16368,
+      "graph_scoped_seconds": 0.60287,
+      "ratio": 1.93,
+      "reachable": 21,
+      "repository": "click",
+      "sha": "333c28d79c"
+    },
+    {
+      "artifacts": 94,
+      "changed_files": 7,
+      "equality_only_seconds": 1.19975,
+      "graph_scoped_seconds": 0.36396,
+      "ratio": 3.296,
+      "reachable": 12,
+      "repository": "click",
+      "sha": "c2ed41490b"
+    },
+    {
+      "artifacts": 94,
+      "changed_files": 0,
+      "equality_only_seconds": 1.16967,
+      "graph_scoped_seconds": 0.20507,
+      "ratio": 5.704,
+      "reachable": 0,
+      "repository": "click",
+      "sha": "cfa01eeb78"
+    },
+    {
+      "artifacts": 94,
+      "changed_files": 3,
+      "equality_only_seconds": 1.18134,
+      "graph_scoped_seconds": 0.57604,
+      "ratio": 2.051,
+      "reachable": 21,
+      "repository": "click",
+      "sha": "0585f456ba"
+    },
+    {
+      "artifacts": 95,
+      "changed_files": 6,
+      "equality_only_seconds": 1.19562,
+      "graph_scoped_seconds": 0.5992,
+      "ratio": 1.995,
+      "reachable": 26,
+      "repository": "click",
+      "sha": "3b16957cba"
+    },
+    {
+      "artifacts": 94,
+      "changed_files": 5,
+      "equality_only_seconds": 1.17179,
+      "graph_scoped_seconds": 0.59933,
+      "ratio": 1.955,
+      "reachable": 24,
+      "repository": "click",
+      "sha": "10b43c211b"
+    },
+    {
+      "artifacts": 95,
+      "changed_files": 6,
+      "equality_only_seconds": 1.1833,
+      "graph_scoped_seconds": 0.60511,
+      "ratio": 1.956,
+      "reachable": 26,
+      "repository": "click",
+      "sha": "5e906a8afb"
+    },
+    {
+      "artifacts": 95,
+      "changed_files": 1,
+      "equality_only_seconds": 1.18431,
+      "graph_scoped_seconds": 0.21037,
+      "ratio": 5.63,
+      "reachable": 4,
+      "repository": "click",
+      "sha": "398f915431"
+    },
+    {
+      "artifacts": 95,
+      "changed_files": 0,
+      "equality_only_seconds": 1.19763,
+      "graph_scoped_seconds": 0.20641,
+      "ratio": 5.802,
+      "reachable": 0,
+      "repository": "click",
+      "sha": "0c9e836c7c"
+    },
+    {
+      "artifacts": 95,
+      "changed_files": 0,
+      "equality_only_seconds": 1.18003,
+      "graph_scoped_seconds": 0.20835,
+      "ratio": 5.664,
+      "reachable": 0,
+      "repository": "click",
+      "sha": "42235de05e"
+    },
+    {
+      "artifacts": 95,
+      "changed_files": 0,
+      "equality_only_seconds": 1.18071,
+      "graph_scoped_seconds": 0.2064,
+      "ratio": 5.721,
+      "reachable": 0,
+      "repository": "click",
+      "sha": "5aa8ac4352"
+    },
+    {
+      "artifacts": 95,
+      "changed_files": 5,
+      "equality_only_seconds": 1.20257,
+      "graph_scoped_seconds": 0.58369,
+      "ratio": 2.06,
+      "reachable": 19,
+      "repository": "click",
+      "sha": "0f4738df88"
+    },
+    {
+      "artifacts": 95,
+      "changed_files": 0,
+      "equality_only_seconds": 1.18713,
+      "graph_scoped_seconds": 0.2054,
+      "ratio": 5.78,
+      "reachable": 0,
+      "repository": "click",
+      "sha": "00e592cea7"
+    },
+    {
+      "artifacts": 95,
+      "changed_files": 2,
+      "equality_only_seconds": 1.1999,
+      "graph_scoped_seconds": 0.6138,
+      "ratio": 1.955,
+      "reachable": 21,
+      "repository": "click",
+      "sha": "047adef258"
+    },
+    {
+      "artifacts": 95,
+      "changed_files": 0,
+      "equality_only_seconds": 1.19024,
+      "graph_scoped_seconds": 0.20422,
+      "ratio": 5.828,
+      "reachable": 0,
+      "repository": "click",
+      "sha": "9c4dfdaebe"
+    },
+    {
+      "artifacts": 105,
+      "changed_files": 27,
+      "equality_only_seconds": 0.97068,
+      "graph_scoped_seconds": 0.63671,
+      "ratio": 1.525,
+      "reachable": 41,
+      "repository": "flask",
+      "sha": "1d49747264"
+    },
+    {
+      "artifacts": 105,
+      "changed_files": 27,
+      "equality_only_seconds": 0.69669,
+      "graph_scoped_seconds": 0.58691,
+      "ratio": 1.187,
+      "reachable": 41,
+      "repository": "flask",
+      "sha": "9fcd34c9f3"
+    },
+    {
+      "artifacts": 105,
+      "changed_files": 1,
+      "equality_only_seconds": 0.69529,
+      "graph_scoped_seconds": 0.34828,
+      "ratio": 1.996,
+      "reachable": 27,
+      "repository": "flask",
+      "sha": "954f5684e4"
+    },
+    {
+      "artifacts": 105,
+      "changed_files": 1,
+      "equality_only_seconds": 0.69333,
+      "graph_scoped_seconds": 0.34569,
+      "ratio": 2.006,
+      "reachable": 27,
+      "repository": "flask",
+      "sha": "36e4a824f3"
+    },
+    {
+      "artifacts": 105,
+      "changed_files": 26,
+      "equality_only_seconds": 0.67219,
+      "graph_scoped_seconds": 0.73867,
+      "ratio": 0.91,
+      "reachable": 41,
+      "repository": "flask",
+      "sha": "8285adf5a4"
+    },
+    {
+      "artifacts": 105,
+      "changed_files": 2,
+      "equality_only_seconds": 0.76784,
+      "graph_scoped_seconds": 0.15749,
+      "ratio": 4.876,
+      "reachable": 5,
+      "repository": "flask",
+      "sha": "5ce121dd84"
+    },
+    {
+      "artifacts": 105,
+      "changed_files": 0,
+      "equality_only_seconds": 0.67069,
+      "graph_scoped_seconds": 0.12379,
+      "ratio": 5.418,
+      "reachable": 0,
+      "repository": "flask",
+      "sha": "548994ea0c"
+    },
+    {
+      "artifacts": 105,
+      "changed_files": 2,
+      "equality_only_seconds": 0.67718,
+      "graph_scoped_seconds": 0.12894,
+      "ratio": 5.252,
+      "reachable": 10,
+      "repository": "flask",
+      "sha": "ff6fa22f4d"
+    },
+    {
+      "artifacts": 105,
+      "changed_files": 0,
+      "equality_only_seconds": 0.66847,
+      "graph_scoped_seconds": 0.12632,
+      "ratio": 5.292,
+      "reachable": 0,
+      "repository": "flask",
+      "sha": "30d1c5d6fc"
+    },
+    {
+      "artifacts": 105,
+      "changed_files": 26,
+      "equality_only_seconds": 0.69623,
+      "graph_scoped_seconds": 0.58499,
+      "ratio": 1.19,
+      "reachable": 41,
+      "repository": "flask",
+      "sha": "6a2f545bfd"
+    },
+    {
+      "artifacts": 105,
+      "changed_files": 2,
+      "equality_only_seconds": 0.69391,
+      "graph_scoped_seconds": 0.18251,
+      "ratio": 3.802,
+      "reachable": 5,
+      "repository": "flask",
+      "sha": "8b4fd5d186"
+    },
+    {
+      "artifacts": 105,
+      "changed_files": 26,
+      "equality_only_seconds": 0.67747,
+      "graph_scoped_seconds": 0.56849,
+      "ratio": 1.192,
+      "reachable": 41,
+      "repository": "flask",
+      "sha": "81798b406f"
+    },
+    {
+      "artifacts": 105,
+      "changed_files": 26,
+      "equality_only_seconds": 0.69165,
+      "graph_scoped_seconds": 0.58765,
+      "ratio": 1.177,
+      "reachable": 41,
+      "repository": "flask",
+      "sha": "514fc6b3e8"
+    },
+    {
+      "artifacts": 105,
+      "changed_files": 2,
+      "equality_only_seconds": 0.69633,
+      "graph_scoped_seconds": 0.36037,
+      "ratio": 1.932,
+      "reachable": 29,
+      "repository": "flask",
+      "sha": "de8429ffda"
+    },
+    {
+      "artifacts": 105,
+      "changed_files": 2,
+      "equality_only_seconds": 0.69777,
+      "graph_scoped_seconds": 0.42742,
+      "ratio": 1.633,
+      "reachable": 29,
+      "repository": "flask",
+      "sha": "7203feabf7"
+    },
+    {
+      "artifacts": 105,
+      "changed_files": 0,
+      "equality_only_seconds": 0.84663,
+      "graph_scoped_seconds": 0.12983,
+      "ratio": 6.521,
+      "reachable": 0,
+      "repository": "flask",
+      "sha": "05e9c6bd63"
+    },
+    {
+      "artifacts": 105,
+      "changed_files": 0,
+      "equality_only_seconds": 0.6884,
+      "graph_scoped_seconds": 0.12687,
+      "ratio": 5.426,
+      "reachable": 0,
+      "repository": "flask",
+      "sha": "3596b1ab61"
+    },
+    {
+      "artifacts": 105,
+      "changed_files": 2,
+      "equality_only_seconds": 0.69838,
+      "graph_scoped_seconds": 0.42738,
+      "ratio": 1.634,
+      "reachable": 29,
+      "repository": "flask",
+      "sha": "89992954ec"
+    },
+    {
+      "artifacts": 105,
+      "changed_files": 0,
+      "equality_only_seconds": 0.69021,
+      "graph_scoped_seconds": 0.12691,
+      "ratio": 5.439,
+      "reachable": 0,
+      "repository": "flask",
+      "sha": "d8eaaba824"
+    },
+    {
+      "artifacts": 105,
+      "changed_files": 1,
+      "equality_only_seconds": 0.69488,
+      "graph_scoped_seconds": 0.13083,
+      "ratio": 5.311,
+      "reachable": 4,
+      "repository": "flask",
+      "sha": "2a8a38b051"
+    },
+    {
+      "artifacts": 62,
+      "changed_files": 0,
+      "equality_only_seconds": 0.70531,
+      "graph_scoped_seconds": 0.11728,
+      "ratio": 6.014,
+      "reachable": 0,
+      "repository": "attrs",
+      "sha": "c1c1e0e25f"
+    },
+    {
+      "artifacts": 62,
+      "changed_files": 11,
+      "equality_only_seconds": 0.7384,
+      "graph_scoped_seconds": 0.49471,
+      "ratio": 1.493,
+      "reachable": 32,
+      "repository": "attrs",
+      "sha": "9b98a730bf"
+    },
+    {
+      "artifacts": 62,
+      "changed_files": 0,
+      "equality_only_seconds": 0.70489,
+      "graph_scoped_seconds": 0.11835,
+      "ratio": 5.956,
+      "reachable": 0,
+      "repository": "attrs",
+      "sha": "21b5746de7"
+    },
+    {
+      "artifacts": 62,
+      "changed_files": 2,
+      "equality_only_seconds": 0.71051,
+      "graph_scoped_seconds": 0.25841,
+      "ratio": 2.75,
+      "reachable": 19,
+      "repository": "attrs",
+      "sha": "29b6081376"
+    },
+    {
+      "artifacts": 62,
+      "changed_files": 2,
+      "equality_only_seconds": 0.7096,
+      "graph_scoped_seconds": 0.26195,
+      "ratio": 2.709,
+      "reachable": 19,
+      "repository": "attrs",
+      "sha": "3e01de41b0"
+    },
+    {
+      "artifacts": 62,
+      "changed_files": 1,
+      "equality_only_seconds": 0.76477,
+      "graph_scoped_seconds": 0.2608,
+      "ratio": 2.932,
+      "reachable": 20,
+      "repository": "attrs",
+      "sha": "f38b8a3f16"
+    },
+    {
+      "artifacts": 62,
+      "changed_files": 2,
+      "equality_only_seconds": 0.70944,
+      "graph_scoped_seconds": 0.28607,
+      "ratio": 2.48,
+      "reachable": 21,
+      "repository": "attrs",
+      "sha": "f53fc5440d"
+    },
+    {
+      "artifacts": 62,
+      "changed_files": 0,
+      "equality_only_seconds": 0.70253,
+      "graph_scoped_seconds": 0.12023,
+      "ratio": 5.843,
+      "reachable": 0,
+      "repository": "attrs",
+      "sha": "8ea85ef83f"
+    },
+    {
+      "artifacts": 62,
+      "changed_files": 0,
+      "equality_only_seconds": 0.69786,
+      "graph_scoped_seconds": 0.12025,
+      "ratio": 5.803,
+      "reachable": 0,
+      "repository": "attrs",
+      "sha": "5c2d9bef37"
+    },
+    {
+      "artifacts": 62,
+      "changed_files": 0,
+      "equality_only_seconds": 0.70247,
+      "graph_scoped_seconds": 0.1181,
+      "ratio": 5.948,
+      "reachable": 0,
+      "repository": "attrs",
+      "sha": "1dcdab4434"
+    },
+    {
+      "artifacts": 63,
+      "changed_files": 4,
+      "equality_only_seconds": 0.6995,
+      "graph_scoped_seconds": 0.15316,
+      "ratio": 4.567,
+      "reachable": 7,
+      "repository": "attrs",
+      "sha": "58c8e9ade6"
+    },
+    {
+      "artifacts": 63,
+      "changed_files": 0,
+      "equality_only_seconds": 0.71314,
+      "graph_scoped_seconds": 0.11824,
+      "ratio": 6.031,
+      "reachable": 0,
+      "repository": "attrs",
+      "sha": "e43b1f9026"
+    },
+    {
+      "artifacts": 63,
+      "changed_files": 0,
+      "equality_only_seconds": 0.69958,
+      "graph_scoped_seconds": 0.11819,
+      "ratio": 5.919,
+      "reachable": 0,
+      "repository": "attrs",
+      "sha": "65c80d7ddf"
+    },
+    {
+      "artifacts": 63,
+      "changed_files": 0,
+      "equality_only_seconds": 0.70347,
+      "graph_scoped_seconds": 0.11816,
+      "ratio": 5.954,
+      "reachable": 0,
+      "repository": "attrs",
+      "sha": "24cbcf1b54"
+    },
+    {
+      "artifacts": 63,
+      "changed_files": 0,
+      "equality_only_seconds": 0.70494,
+      "graph_scoped_seconds": 0.1182,
+      "ratio": 5.964,
+      "reachable": 0,
+      "repository": "attrs",
+      "sha": "b6f6f76d77"
+    },
+    {
+      "artifacts": 63,
+      "changed_files": 0,
+      "equality_only_seconds": 0.70186,
+      "graph_scoped_seconds": 0.11807,
+      "ratio": 5.944,
+      "reachable": 0,
+      "repository": "attrs",
+      "sha": "42f56c998a"
+    },
+    {
+      "artifacts": 63,
+      "changed_files": 0,
+      "equality_only_seconds": 0.70302,
+      "graph_scoped_seconds": 0.12208,
+      "ratio": 5.759,
+      "reachable": 0,
+      "repository": "attrs",
+      "sha": "51e8a602f3"
+    },
+    {
+      "artifacts": 63,
+      "changed_files": 0,
+      "equality_only_seconds": 0.69828,
+      "graph_scoped_seconds": 0.11832,
+      "ratio": 5.902,
+      "reachable": 0,
+      "repository": "attrs",
+      "sha": "1ea13ff576"
+    },
+    {
+      "artifacts": 63,
+      "changed_files": 2,
+      "equality_only_seconds": 0.71025,
+      "graph_scoped_seconds": 0.13959,
+      "ratio": 5.088,
+      "reachable": 5,
+      "repository": "attrs",
+      "sha": "3bb6382a7c"
+    },
+    {
+      "artifacts": 63,
+      "changed_files": 2,
+      "equality_only_seconds": 0.70836,
+      "graph_scoped_seconds": 0.13921,
+      "ratio": 5.089,
+      "reachable": 5,
+      "repository": "attrs",
+      "sha": "c1dc5dcba1"
+    },
+    {
+      "artifacts": 180,
+      "changed_files": 0,
+      "equality_only_seconds": 0.18263,
+      "graph_scoped_seconds": 0.04672,
+      "ratio": 3.909,
+      "reachable": 0,
+      "repository": "express",
+      "sha": "8cc3afa8e3"
+    },
+    {
+      "artifacts": 180,
+      "changed_files": 0,
+      "equality_only_seconds": 0.18153,
+      "graph_scoped_seconds": 0.04662,
+      "ratio": 3.894,
+      "reachable": 0,
+      "repository": "express",
+      "sha": "6340c1eaae"
+    },
+    {
+      "artifacts": 180,
+      "changed_files": 0,
+      "equality_only_seconds": 0.18359,
+      "graph_scoped_seconds": 0.04664,
+      "ratio": 3.936,
+      "reachable": 0,
+      "repository": "express",
+      "sha": "f873ac2312"
+    },
+    {
+      "artifacts": 180,
+      "changed_files": 0,
+      "equality_only_seconds": 0.18304,
+      "graph_scoped_seconds": 0.04666,
+      "ratio": 3.923,
+      "reachable": 0,
+      "repository": "express",
+      "sha": "2eae22b1e1"
+    },
+    {
+      "artifacts": 180,
+      "changed_files": 0,
+      "equality_only_seconds": 0.18462,
+      "graph_scoped_seconds": 0.04694,
+      "ratio": 3.933,
+      "reachable": 0,
+      "repository": "express",
+      "sha": "f5c159b112"
+    },
+    {
+      "artifacts": 180,
+      "changed_files": 0,
+      "equality_only_seconds": 0.18415,
+      "graph_scoped_seconds": 0.04652,
+      "ratio": 3.958,
+      "reachable": 0,
+      "repository": "express",
+      "sha": "64576bde91"
+    },
+    {
+      "artifacts": 180,
+      "changed_files": 0,
+      "equality_only_seconds": 0.1842,
+      "graph_scoped_seconds": 0.04681,
+      "ratio": 3.935,
+      "reachable": 0,
+      "repository": "express",
+      "sha": "777001a0f5"
+    },
+    {
+      "artifacts": 180,
+      "changed_files": 0,
+      "equality_only_seconds": 0.18191,
+      "graph_scoped_seconds": 0.04668,
+      "ratio": 3.897,
+      "reachable": 0,
+      "repository": "express",
+      "sha": "dae209ae65"
+    },
+    {
+      "artifacts": 180,
+      "changed_files": 0,
+      "equality_only_seconds": 0.1816,
+      "graph_scoped_seconds": 0.04669,
+      "ratio": 3.889,
+      "reachable": 0,
+      "repository": "express",
+      "sha": "a08da78e64"
+    },
+    {
+      "artifacts": 180,
+      "changed_files": 1,
+      "equality_only_seconds": 0.18862,
+      "graph_scoped_seconds": 0.05094,
+      "ratio": 3.702,
+      "reachable": 4,
+      "repository": "express",
+      "sha": "cb19f04170"
+    },
+    {
+      "artifacts": 180,
+      "changed_files": 1,
+      "equality_only_seconds": 0.18553,
+      "graph_scoped_seconds": 0.05009,
+      "ratio": 3.704,
+      "reachable": 13,
+      "repository": "express",
+      "sha": "90ec6206d3"
+    },
+    {
+      "artifacts": 180,
+      "changed_files": 1,
+      "equality_only_seconds": 0.18548,
+      "graph_scoped_seconds": 0.04964,
+      "ratio": 3.736,
+      "reachable": 13,
+      "repository": "express",
+      "sha": "9d8223d92e"
+    },
+    {
+      "artifacts": 180,
+      "changed_files": 0,
+      "equality_only_seconds": 0.18393,
+      "graph_scoped_seconds": 0.04691,
+      "ratio": 3.921,
+      "reachable": 0,
+      "repository": "express",
+      "sha": "b3004cb8c8"
+    },
+    {
+      "artifacts": 180,
+      "changed_files": 4,
+      "equality_only_seconds": 0.19545,
+      "graph_scoped_seconds": 0.05655,
+      "ratio": 3.456,
+      "reachable": 17,
+      "repository": "express",
+      "sha": "59e205a57a"
+    },
+    {
+      "artifacts": 180,
+      "changed_files": 2,
+      "equality_only_seconds": 0.18913,
+      "graph_scoped_seconds": 0.05532,
+      "ratio": 3.419,
+      "reachable": 15,
+      "repository": "express",
+      "sha": "18e5985b8a"
+    },
+    {
+      "artifacts": 180,
+      "changed_files": 0,
+      "equality_only_seconds": 0.18208,
+      "graph_scoped_seconds": 0.04672,
+      "ratio": 3.897,
+      "reachable": 0,
+      "repository": "express",
+      "sha": "66878d3e70"
+    },
+    {
+      "artifacts": 180,
+      "changed_files": 0,
+      "equality_only_seconds": 0.18125,
+      "graph_scoped_seconds": 0.04685,
+      "ratio": 3.869,
+      "reachable": 0,
+      "repository": "express",
+      "sha": "5175d2f357"
+    },
+    {
+      "artifacts": 180,
+      "changed_files": 0,
+      "equality_only_seconds": 0.18364,
+      "graph_scoped_seconds": 0.04647,
+      "ratio": 3.952,
+      "reachable": 0,
+      "repository": "express",
+      "sha": "ba006766fb"
+    },
+    {
+      "artifacts": 180,
+      "changed_files": 2,
+      "equality_only_seconds": 0.19268,
+      "graph_scoped_seconds": 0.05059,
+      "ratio": 3.808,
+      "reachable": 15,
+      "repository": "express",
+      "sha": "ae6dd37680"
+    },
+    {
+      "artifacts": 180,
+      "changed_files": 0,
+      "equality_only_seconds": 0.18392,
+      "graph_scoped_seconds": 0.04654,
+      "ratio": 3.952,
+      "reachable": 0,
+      "repository": "express",
+      "sha": "a3714473fe"
+    },
+    {
+      "artifacts": 45,
+      "changed_files": 1,
+      "equality_only_seconds": 0.35972,
+      "graph_scoped_seconds": 0.07424,
+      "ratio": 4.845,
+      "reachable": 8,
+      "repository": "lodash",
+      "sha": "0783181470"
+    },
+    {
+      "artifacts": 45,
+      "changed_files": 2,
+      "equality_only_seconds": 0.35897,
+      "graph_scoped_seconds": 0.0696,
+      "ratio": 5.158,
+      "reachable": 5,
+      "repository": "lodash",
+      "sha": "b8190803d4"
+    },
+    {
+      "artifacts": 45,
+      "changed_files": 3,
+      "equality_only_seconds": 0.36707,
+      "graph_scoped_seconds": 0.12877,
+      "ratio": 2.851,
+      "reachable": 11,
+      "repository": "lodash",
+      "sha": "18ba0a32f4"
+    },
+    {
+      "artifacts": 46,
+      "changed_files": 5,
+      "equality_only_seconds": 0.37957,
+      "graph_scoped_seconds": 0.29548,
+      "ratio": 1.285,
+      "reachable": 13,
+      "repository": "lodash",
+      "sha": "fe8d32eda8"
+    },
+    {
+      "artifacts": 46,
+      "changed_files": 4,
+      "equality_only_seconds": 0.38058,
+      "graph_scoped_seconds": 0.3006,
+      "ratio": 1.266,
+      "reachable": 12,
+      "repository": "lodash",
+      "sha": "879aaa9313"
+    },
+    {
+      "artifacts": 45,
+      "changed_files": 1,
+      "equality_only_seconds": 0.36896,
+      "graph_scoped_seconds": 0.18742,
+      "ratio": 1.969,
+      "reachable": 4,
+      "repository": "lodash",
+      "sha": "1073a7693e"
+    },
+    {
+      "artifacts": 45,
+      "changed_files": 1,
+      "equality_only_seconds": 0.36747,
+      "graph_scoped_seconds": 0.18661,
+      "ratio": 1.969,
+      "reachable": 4,
+      "repository": "lodash",
+      "sha": "af63457303"
+    },
+    {
+      "artifacts": 45,
+      "changed_files": 5,
+      "equality_only_seconds": 0.38125,
+      "graph_scoped_seconds": 0.14781,
+      "ratio": 2.579,
+      "reachable": 13,
+      "repository": "lodash",
+      "sha": "59be2de61f"
+    },
+    {
+      "artifacts": 45,
+      "changed_files": 0,
+      "equality_only_seconds": 0.35777,
+      "graph_scoped_seconds": 0.01649,
+      "ratio": 21.7,
+      "reachable": 0,
+      "repository": "lodash",
+      "sha": "62e91bc6a3"
+    },
+    {
+      "artifacts": 45,
+      "changed_files": 3,
+      "equality_only_seconds": 0.37461,
+      "graph_scoped_seconds": 0.28704,
+      "ratio": 1.305,
+      "reachable": 11,
+      "repository": "lodash",
+      "sha": "75535f5788"
+    },
+    {
+      "artifacts": 45,
+      "changed_files": 5,
+      "equality_only_seconds": 0.37483,
+      "graph_scoped_seconds": 0.14923,
+      "ratio": 2.512,
+      "reachable": 13,
+      "repository": "lodash",
+      "sha": "cb0b9b9212"
+    },
+    {
+      "artifacts": 45,
+      "changed_files": 0,
+      "equality_only_seconds": 0.35603,
+      "graph_scoped_seconds": 0.01643,
+      "ratio": 21.672,
+      "reachable": 0,
+      "repository": "lodash",
+      "sha": "3a546c4fe6"
+    },
+    {
+      "artifacts": 45,
+      "changed_files": 0,
+      "equality_only_seconds": 0.35744,
+      "graph_scoped_seconds": 0.01662,
+      "ratio": 21.503,
+      "reachable": 0,
+      "repository": "lodash",
+      "sha": "a023532790"
+    },
+    {
+      "artifacts": 45,
+      "changed_files": 1,
+      "equality_only_seconds": 0.36342,
+      "graph_scoped_seconds": 0.18671,
+      "ratio": 1.946,
+      "reachable": 4,
+      "repository": "lodash",
+      "sha": "7fc486e838"
+    },
+    {
+      "artifacts": 45,
+      "changed_files": 1,
+      "equality_only_seconds": 0.3632,
+      "graph_scoped_seconds": 0.18738,
+      "ratio": 1.938,
+      "reachable": 4,
+      "repository": "lodash",
+      "sha": "9646df1207"
+    },
+    {
+      "artifacts": 45,
+      "changed_files": 0,
+      "equality_only_seconds": 0.35783,
+      "graph_scoped_seconds": 0.01647,
+      "ratio": 21.725,
+      "reachable": 0,
+      "repository": "lodash",
+      "sha": "d9bad111b5"
+    },
+    {
+      "artifacts": 45,
+      "changed_files": 0,
+      "equality_only_seconds": 0.3559,
+      "graph_scoped_seconds": 0.01652,
+      "ratio": 21.548,
+      "reachable": 0,
+      "repository": "lodash",
+      "sha": "0add4cd5e8"
+    },
+    {
+      "artifacts": 45,
+      "changed_files": 1,
+      "equality_only_seconds": 0.36669,
+      "graph_scoped_seconds": 0.18759,
+      "ratio": 1.955,
+      "reachable": 4,
+      "repository": "lodash",
+      "sha": "be2b153da4"
+    },
+    {
+      "artifacts": 45,
+      "changed_files": 1,
+      "equality_only_seconds": 0.39149,
+      "graph_scoped_seconds": 0.02494,
+      "ratio": 15.696,
+      "reachable": 4,
+      "repository": "lodash",
+      "sha": "9429a4ee03"
+    },
+    {
+      "artifacts": 45,
+      "changed_files": 2,
+      "equality_only_seconds": 0.53697,
+      "graph_scoped_seconds": 0.15822,
+      "ratio": 3.394,
+      "reachable": 10,
+      "repository": "lodash",
+      "sha": "a666ba5910"
+    },
+    {
+      "artifacts": 18,
+      "changed_files": 0,
+      "equality_only_seconds": 0.00809,
+      "graph_scoped_seconds": 0.00362,
+      "ratio": 2.231,
+      "reachable": 0,
+      "repository": "chalk",
+      "sha": "4a10354857"
+    },
+    {
+      "artifacts": 18,
+      "changed_files": 0,
+      "equality_only_seconds": 0.00809,
+      "graph_scoped_seconds": 0.0013,
+      "ratio": 6.219,
+      "reachable": 0,
+      "repository": "chalk",
+      "sha": "f8381204fb"
+    },
+    {
+      "artifacts": 18,
+      "changed_files": 0,
+      "equality_only_seconds": 0.00809,
+      "graph_scoped_seconds": 0.0013,
+      "ratio": 6.216,
+      "reachable": 0,
+      "repository": "chalk",
+      "sha": "83acfcf8cb"
+    },
+    {
+      "artifacts": 18,
+      "changed_files": 0,
+      "equality_only_seconds": 0.0081,
+      "graph_scoped_seconds": 0.00132,
+      "ratio": 6.122,
+      "reachable": 0,
+      "repository": "chalk",
+      "sha": "fc809b686d"
+    },
+    {
+      "artifacts": 18,
+      "changed_files": 0,
+      "equality_only_seconds": 0.00808,
+      "graph_scoped_seconds": 0.0013,
+      "ratio": 6.24,
+      "reachable": 0,
+      "repository": "chalk",
+      "sha": "4ebb62d1ca"
+    },
+    {
+      "artifacts": 18,
+      "changed_files": 0,
+      "equality_only_seconds": 0.0081,
+      "graph_scoped_seconds": 0.0013,
+      "ratio": 6.225,
+      "reachable": 0,
+      "repository": "chalk",
+      "sha": "5dbc1e2633"
+    },
+    {
+      "artifacts": 18,
+      "changed_files": 0,
+      "equality_only_seconds": 0.0081,
+      "graph_scoped_seconds": 0.0013,
+      "ratio": 6.214,
+      "reachable": 0,
+      "repository": "chalk",
+      "sha": "79ee2d386c"
+    },
+    {
+      "artifacts": 18,
+      "changed_files": 0,
+      "equality_only_seconds": 0.00808,
+      "graph_scoped_seconds": 0.00131,
+      "ratio": 6.144,
+      "reachable": 0,
+      "repository": "chalk",
+      "sha": "67db246ae0"
+    },
+    {
+      "artifacts": 18,
+      "changed_files": 0,
+      "equality_only_seconds": 0.00811,
+      "graph_scoped_seconds": 0.00131,
+      "ratio": 6.168,
+      "reachable": 0,
+      "repository": "chalk",
+      "sha": "a8f5bf7a67"
+    },
+    {
+      "artifacts": 18,
+      "changed_files": 0,
+      "equality_only_seconds": 0.00807,
+      "graph_scoped_seconds": 0.00131,
+      "ratio": 6.184,
+      "reachable": 0,
+      "repository": "chalk",
+      "sha": "5c91505e18"
+    },
+    {
+      "artifacts": 18,
+      "changed_files": 0,
+      "equality_only_seconds": 0.0081,
+      "graph_scoped_seconds": 0.0013,
+      "ratio": 6.239,
+      "reachable": 0,
+      "repository": "chalk",
+      "sha": "51557784b8"
+    },
+    {
+      "artifacts": 18,
+      "changed_files": 0,
+      "equality_only_seconds": 0.00813,
+      "graph_scoped_seconds": 0.0013,
+      "ratio": 6.256,
+      "reachable": 0,
+      "repository": "chalk",
+      "sha": "aa06bb5ac3"
+    },
+    {
+      "artifacts": 18,
+      "changed_files": 6,
+      "equality_only_seconds": 0.02839,
+      "graph_scoped_seconds": 0.00795,
+      "ratio": 3.571,
+      "reachable": 18,
+      "repository": "chalk",
+      "sha": "678e550545"
+    },
+    {
+      "artifacts": 18,
+      "changed_files": 3,
+      "equality_only_seconds": 0.01616,
+      "graph_scoped_seconds": 0.00829,
+      "ratio": 1.948,
+      "reachable": 18,
+      "repository": "chalk",
+      "sha": "ff549c534c"
+    },
+    {
+      "artifacts": 18,
+      "changed_files": 1,
+      "equality_only_seconds": 0.01029,
+      "graph_scoped_seconds": 0.00775,
+      "ratio": 1.328,
+      "reachable": 17,
+      "repository": "chalk",
+      "sha": "fa5cff280e"
+    },
+    {
+      "artifacts": 17,
+      "changed_files": 8,
+      "equality_only_seconds": 0.03332,
+      "graph_scoped_seconds": 0.0099,
+      "ratio": 3.365,
+      "reachable": 17,
+      "repository": "chalk",
+      "sha": "8a94e0ebfc"
+    },
+    {
+      "artifacts": 19,
+      "changed_files": 2,
+      "equality_only_seconds": 0.01679,
+      "graph_scoped_seconds": 0.0033,
+      "ratio": 5.087,
+      "reachable": 5,
+      "repository": "chalk",
+      "sha": "e91293130c"
+    },
+    {
+      "artifacts": 19,
+      "changed_files": 3,
+      "equality_only_seconds": 0.02307,
+      "graph_scoped_seconds": 0.01206,
+      "ratio": 1.912,
+      "reachable": 18,
+      "repository": "chalk",
+      "sha": "4c304dd72c"
+    },
+    {
+      "artifacts": 19,
+      "changed_files": 6,
+      "equality_only_seconds": 0.03074,
+      "graph_scoped_seconds": 0.01493,
+      "ratio": 2.059,
+      "reachable": 20,
+      "repository": "chalk",
+      "sha": "5729845f33"
+    },
+    {
+      "artifacts": 19,
+      "changed_files": 0,
+      "equality_only_seconds": 0.01472,
+      "graph_scoped_seconds": 0.00211,
+      "ratio": 6.988,
+      "reachable": 0,
+      "repository": "chalk",
+      "sha": "661317e6f9"
+    },
+    {
+      "artifacts": 106,
+      "changed_files": 0,
+      "equality_only_seconds": 0.28412,
+      "graph_scoped_seconds": 0.17252,
+      "ratio": 1.647,
+      "reachable": 0,
+      "repository": "gin",
+      "sha": "48667a2dd1"
+    },
+    {
+      "artifacts": 106,
+      "changed_files": 1,
+      "equality_only_seconds": 0.28859,
+      "graph_scoped_seconds": 0.17339,
+      "ratio": 1.664,
+      "reachable": 4,
+      "repository": "gin",
+      "sha": "6d880724cc"
+    },
+    {
+      "artifacts": 106,
+      "changed_files": 0,
+      "equality_only_seconds": 0.28409,
+      "graph_scoped_seconds": 0.17295,
+      "ratio": 1.643,
+      "reachable": 0,
+      "repository": "gin",
+      "sha": "65d1c470ec"
+    },
+    {
+      "artifacts": 106,
+      "changed_files": 0,
+      "equality_only_seconds": 0.28782,
+      "graph_scoped_seconds": 0.17194,
+      "ratio": 1.674,
+      "reachable": 0,
+      "repository": "gin",
+      "sha": "a749e4d33c"
+    },
+    {
+      "artifacts": 106,
+      "changed_files": 0,
+      "equality_only_seconds": 0.28226,
+      "graph_scoped_seconds": 0.17334,
+      "ratio": 1.628,
+      "reachable": 0,
+      "repository": "gin",
+      "sha": "ecd26c8835"
+    },
+    {
+      "artifacts": 106,
+      "changed_files": 1,
+      "equality_only_seconds": 0.28928,
+      "graph_scoped_seconds": 0.17987,
+      "ratio": 1.608,
+      "reachable": 4,
+      "repository": "gin",
+      "sha": "d3ffc99852"
+    },
+    {
+      "artifacts": 106,
+      "changed_files": 0,
+      "equality_only_seconds": 0.28442,
+      "graph_scoped_seconds": 0.17318,
+      "ratio": 1.642,
+      "reachable": 0,
+      "repository": "gin",
+      "sha": "5f4f964325"
+    },
+    {
+      "artifacts": 106,
+      "changed_files": 1,
+      "equality_only_seconds": 0.28889,
+      "graph_scoped_seconds": 0.19463,
+      "ratio": 1.484,
+      "reachable": 11,
+      "repository": "gin",
+      "sha": "c79f5d466e"
+    },
+    {
+      "artifacts": 106,
+      "changed_files": 2,
+      "equality_only_seconds": 0.29362,
+      "graph_scoped_seconds": 0.1933,
+      "ratio": 1.519,
+      "reachable": 5,
+      "repository": "gin",
+      "sha": "96ece6a141"
+    },
+    {
+      "artifacts": 106,
+      "changed_files": 1,
+      "equality_only_seconds": 0.28915,
+      "graph_scoped_seconds": 0.17717,
+      "ratio": 1.632,
+      "reachable": 4,
+      "repository": "gin",
+      "sha": "88c4263538"
+    },
+    {
+      "artifacts": 106,
+      "changed_files": 0,
+      "equality_only_seconds": 0.28357,
+      "graph_scoped_seconds": 0.17287,
+      "ratio": 1.64,
+      "reachable": 0,
+      "repository": "gin",
+      "sha": "8d0468f728"
+    },
+    {
+      "artifacts": 106,
+      "changed_files": 2,
+      "equality_only_seconds": 0.29375,
+      "graph_scoped_seconds": 0.17533,
+      "ratio": 1.675,
+      "reachable": 5,
+      "repository": "gin",
+      "sha": "d75fcd4c9a"
+    },
+    {
+      "artifacts": 106,
+      "changed_files": 0,
+      "equality_only_seconds": 0.28501,
+      "graph_scoped_seconds": 0.17321,
+      "ratio": 1.645,
+      "reachable": 0,
+      "repository": "gin",
+      "sha": "2e4d4f3896"
+    },
+    {
+      "artifacts": 106,
+      "changed_files": 2,
+      "equality_only_seconds": 0.2939,
+      "graph_scoped_seconds": 0.1927,
+      "ratio": 1.525,
+      "reachable": 5,
+      "repository": "gin",
+      "sha": "293ad7edeb"
+    },
+    {
+      "artifacts": 106,
+      "changed_files": 2,
+      "equality_only_seconds": 0.40145,
+      "graph_scoped_seconds": 0.1778,
+      "ratio": 2.258,
+      "reachable": 5,
+      "repository": "gin",
+      "sha": "4a3eb31fb1"
+    },
+    {
+      "artifacts": 106,
+      "changed_files": 1,
+      "equality_only_seconds": 0.29151,
+      "graph_scoped_seconds": 0.17578,
+      "ratio": 1.658,
+      "reachable": 4,
+      "repository": "gin",
+      "sha": "074b669a95"
+    },
+    {
+      "artifacts": 106,
+      "changed_files": 1,
+      "equality_only_seconds": 0.29294,
+      "graph_scoped_seconds": 0.19041,
+      "ratio": 1.538,
+      "reachable": 4,
+      "repository": "gin",
+      "sha": "da1e108614"
+    },
+    {
+      "artifacts": 106,
+      "changed_files": 2,
+      "equality_only_seconds": 0.29588,
+      "graph_scoped_seconds": 0.19724,
+      "ratio": 1.5,
+      "reachable": 5,
+      "repository": "gin",
+      "sha": "d9307dbcbb"
+    },
+    {
+      "artifacts": 106,
+      "changed_files": 0,
+      "equality_only_seconds": 0.28622,
+      "graph_scoped_seconds": 0.1739,
+      "ratio": 1.646,
+      "reachable": 0,
+      "repository": "gin",
+      "sha": "03f3e420a3"
+    },
+    {
+      "artifacts": 106,
+      "changed_files": 1,
+      "equality_only_seconds": 0.29407,
+      "graph_scoped_seconds": 0.17826,
+      "ratio": 1.65,
+      "reachable": 4,
+      "repository": "gin",
+      "sha": "34dac209ff"
+    },
+    {
+      "artifacts": 39,
+      "changed_files": 6,
+      "equality_only_seconds": 0.123,
+      "graph_scoped_seconds": 0.05645,
+      "ratio": 2.179,
+      "reachable": 11,
+      "repository": "cobra",
+      "sha": "4af7b64d31"
+    },
+    {
+      "artifacts": 39,
+      "changed_files": 0,
+      "equality_only_seconds": 0.0989,
+      "graph_scoped_seconds": 0.02661,
+      "ratio": 3.716,
+      "reachable": 0,
+      "repository": "cobra",
+      "sha": "c8289c1030"
+    },
+    {
+      "artifacts": 39,
+      "changed_files": 2,
+      "equality_only_seconds": 0.10733,
+      "graph_scoped_seconds": 0.05256,
+      "ratio": 2.042,
+      "reachable": 5,
+      "repository": "cobra",
+      "sha": "6dec1ae266"
+    },
+    {
+      "artifacts": 39,
+      "changed_files": 0,
+      "equality_only_seconds": 0.0996,
+      "graph_scoped_seconds": 0.02692,
+      "ratio": 3.699,
+      "reachable": 0,
+      "repository": "cobra",
+      "sha": "dcaf42e263"
+    },
+    {
+      "artifacts": 39,
+      "changed_files": 0,
+      "equality_only_seconds": 0.09927,
+      "graph_scoped_seconds": 0.0268,
+      "ratio": 3.703,
+      "reachable": 0,
+      "repository": "cobra",
+      "sha": "3f3b818825"
+    },
+    {
+      "artifacts": 39,
+      "changed_files": 1,
+      "equality_only_seconds": 0.10306,
+      "graph_scoped_seconds": 0.03416,
+      "ratio": 3.017,
+      "reachable": 4,
+      "repository": "cobra",
+      "sha": "51d6751967"
+    },
+    {
+      "artifacts": 39,
+      "changed_files": 0,
+      "equality_only_seconds": 0.09881,
+      "graph_scoped_seconds": 0.02689,
+      "ratio": 3.675,
+      "reachable": 0,
+      "repository": "cobra",
+      "sha": "7da941c354"
+    },
+    {
+      "artifacts": 39,
+      "changed_files": 0,
+      "equality_only_seconds": 0.09916,
+      "graph_scoped_seconds": 0.02687,
+      "ratio": 3.691,
+      "reachable": 0,
+      "repository": "cobra",
+      "sha": "0629892556"
+    },
+    {
+      "artifacts": 39,
+      "changed_files": 0,
+      "equality_only_seconds": 0.09941,
+      "graph_scoped_seconds": 0.02673,
+      "ratio": 3.72,
+      "reachable": 0,
+      "repository": "cobra",
+      "sha": "e2dd29ddc3"
+    },
+    {
+      "artifacts": 39,
+      "changed_files": 1,
+      "equality_only_seconds": 0.1034,
+      "graph_scoped_seconds": 0.03411,
+      "ratio": 3.031,
+      "reachable": 4,
+      "repository": "cobra",
+      "sha": "117698a604"
+    },
+    {
+      "artifacts": 39,
+      "changed_files": 1,
+      "equality_only_seconds": 0.1041,
+      "graph_scoped_seconds": 0.03427,
+      "ratio": 3.038,
+      "reachable": 4,
+      "repository": "cobra",
+      "sha": "fc81d20034"
+    },
+    {
+      "artifacts": 39,
+      "changed_files": 0,
+      "equality_only_seconds": 0.099,
+      "graph_scoped_seconds": 0.02708,
+      "ratio": 3.656,
+      "reachable": 0,
+      "repository": "cobra",
+      "sha": "346d408fe7"
+    },
+    {
+      "artifacts": 39,
+      "changed_files": 1,
+      "equality_only_seconds": 0.10255,
+      "graph_scoped_seconds": 0.02797,
+      "ratio": 3.666,
+      "reachable": 5,
+      "repository": "cobra",
+      "sha": "88b30ab89d"
+    },
+    {
+      "artifacts": 39,
+      "changed_files": 1,
+      "equality_only_seconds": 0.10207,
+      "graph_scoped_seconds": 0.02723,
+      "ratio": 3.748,
+      "reachable": 4,
+      "repository": "cobra",
+      "sha": "10d4b48a79"
+    },
+    {
+      "artifacts": 39,
+      "changed_files": 1,
+      "equality_only_seconds": 0.10218,
+      "graph_scoped_seconds": 0.02712,
+      "ratio": 3.767,
+      "reachable": 4,
+      "repository": "cobra",
+      "sha": "61968e893e"
+    },
+    {
+      "artifacts": 39,
+      "changed_files": 0,
+      "equality_only_seconds": 0.09898,
+      "graph_scoped_seconds": 0.02686,
+      "ratio": 3.685,
+      "reachable": 0,
+      "repository": "cobra",
+      "sha": "85c12c2201"
+    },
+    {
+      "artifacts": 39,
+      "changed_files": 1,
+      "equality_only_seconds": 0.10357,
+      "graph_scoped_seconds": 0.03027,
+      "ratio": 3.422,
+      "reachable": 4,
+      "repository": "cobra",
+      "sha": "f2878bab8c"
+    },
+    {
+      "artifacts": 39,
+      "changed_files": 2,
+      "equality_only_seconds": 0.1072,
+      "graph_scoped_seconds": 0.05345,
+      "ratio": 2.006,
+      "reachable": 5,
+      "repository": "cobra",
+      "sha": "746ef07158"
+    },
+    {
+      "artifacts": 39,
+      "changed_files": 2,
+      "equality_only_seconds": 0.10598,
+      "graph_scoped_seconds": 0.03092,
+      "ratio": 3.428,
+      "reachable": 5,
+      "repository": "cobra",
+      "sha": "ad460ea8f2"
+    },
+    {
+      "artifacts": 39,
+      "changed_files": 0,
+      "equality_only_seconds": 0.10084,
+      "graph_scoped_seconds": 0.02669,
+      "ratio": 3.778,
+      "reachable": 0,
+      "repository": "cobra",
+      "sha": "adbc881390"
+    },
+    {
+      "artifacts": 57,
+      "changed_files": 0,
+      "equality_only_seconds": 0.08008,
+      "graph_scoped_seconds": 0.04392,
+      "ratio": 1.823,
+      "reachable": 0,
+      "repository": "logrus",
+      "sha": "ca74dacf60"
+    },
+    {
+      "artifacts": 57,
+      "changed_files": 3,
+      "equality_only_seconds": 0.0889,
+      "graph_scoped_seconds": 0.05004,
+      "ratio": 1.777,
+      "reachable": 8,
+      "repository": "logrus",
+      "sha": "cd2c7ff1a7"
+    },
+    {
+      "artifacts": 57,
+      "changed_files": 0,
+      "equality_only_seconds": 0.08019,
+      "graph_scoped_seconds": 0.04462,
+      "ratio": 1.797,
+      "reachable": 0,
+      "repository": "logrus",
+      "sha": "f170ce15c8"
+    },
+    {
+      "artifacts": 57,
+      "changed_files": 4,
+      "equality_only_seconds": 0.09318,
+      "graph_scoped_seconds": 0.05166,
+      "ratio": 1.804,
+      "reachable": 8,
+      "repository": "logrus",
+      "sha": "3e820c30ea"
+    },
+    {
+      "artifacts": 57,
+      "changed_files": 0,
+      "equality_only_seconds": 0.08269,
+      "graph_scoped_seconds": 0.04459,
+      "ratio": 1.855,
+      "reachable": 0,
+      "repository": "logrus",
+      "sha": "025ccbd688"
+    },
+    {
+      "artifacts": 57,
+      "changed_files": 2,
+      "equality_only_seconds": 0.09017,
+      "graph_scoped_seconds": 0.0489,
+      "ratio": 1.844,
+      "reachable": 5,
+      "repository": "logrus",
+      "sha": "a7393386f0"
+    },
+    {
+      "artifacts": 57,
+      "changed_files": 0,
+      "equality_only_seconds": 0.08275,
+      "graph_scoped_seconds": 0.04496,
+      "ratio": 1.841,
+      "reachable": 0,
+      "repository": "logrus",
+      "sha": "5226a8ba9c"
+    },
+    {
+      "artifacts": 57,
+      "changed_files": 0,
+      "equality_only_seconds": 0.08205,
+      "graph_scoped_seconds": 0.04479,
+      "ratio": 1.832,
+      "reachable": 0,
+      "repository": "logrus",
+      "sha": "972503ed7b"
+    },
+    {
+      "artifacts": 57,
+      "changed_files": 0,
+      "equality_only_seconds": 0.08198,
+      "graph_scoped_seconds": 0.04471,
+      "ratio": 1.834,
+      "reachable": 0,
+      "repository": "logrus",
+      "sha": "76c4de676d"
+    },
+    {
+      "artifacts": 57,
+      "changed_files": 0,
+      "equality_only_seconds": 0.08205,
+      "graph_scoped_seconds": 0.04455,
+      "ratio": 1.842,
+      "reachable": 0,
+      "repository": "logrus",
+      "sha": "6be54c5dbb"
+    },
+    {
+      "artifacts": 57,
+      "changed_files": 2,
+      "equality_only_seconds": 0.08793,
+      "graph_scoped_seconds": 0.05127,
+      "ratio": 1.715,
+      "reachable": 8,
+      "repository": "logrus",
+      "sha": "4069973f07"
+    },
+    {
+      "artifacts": 57,
+      "changed_files": 0,
+      "equality_only_seconds": 0.08246,
+      "graph_scoped_seconds": 0.04506,
+      "ratio": 1.83,
+      "reachable": 0,
+      "repository": "logrus",
+      "sha": "0cee61e3ee"
+    },
+    {
+      "artifacts": 60,
+      "changed_files": 5,
+      "equality_only_seconds": 0.10379,
+      "graph_scoped_seconds": 0.05694,
+      "ratio": 1.823,
+      "reachable": 11,
+      "repository": "logrus",
+      "sha": "30a5487f29"
+    },
+    {
+      "artifacts": 60,
+      "changed_files": 0,
+      "equality_only_seconds": 0.08829,
+      "graph_scoped_seconds": 0.04945,
+      "ratio": 1.785,
+      "reachable": 0,
+      "repository": "logrus",
+      "sha": "e5b377a793"
+    },
+    {
+      "artifacts": 60,
+      "changed_files": 3,
+      "equality_only_seconds": 0.09723,
+      "graph_scoped_seconds": 0.0573,
+      "ratio": 1.697,
+      "reachable": 11,
+      "repository": "logrus",
+      "sha": "a3e1580e2b"
+    },
+    {
+      "artifacts": 60,
+      "changed_files": 0,
+      "equality_only_seconds": 0.08774,
+      "graph_scoped_seconds": 0.0495,
+      "ratio": 1.772,
+      "reachable": 0,
+      "repository": "logrus",
+      "sha": "84cedf9d8b"
+    },
+    {
+      "artifacts": 60,
+      "changed_files": 3,
+      "equality_only_seconds": 0.09635,
+      "graph_scoped_seconds": 0.05065,
+      "ratio": 1.902,
+      "reachable": 6,
+      "repository": "logrus",
+      "sha": "f156a33552"
+    },
+    {
+      "artifacts": 60,
+      "changed_files": 0,
+      "equality_only_seconds": 0.08707,
+      "graph_scoped_seconds": 0.04875,
+      "ratio": 1.786,
+      "reachable": 0,
+      "repository": "logrus",
+      "sha": "8ebae73c05"
+    },
+    {
+      "artifacts": 60,
+      "changed_files": 1,
+      "equality_only_seconds": 0.09094,
+      "graph_scoped_seconds": 0.04975,
+      "ratio": 1.828,
+      "reachable": 4,
+      "repository": "logrus",
+      "sha": "6b6a3a624e"
+    },
+    {
+      "artifacts": 60,
+      "changed_files": 0,
+      "equality_only_seconds": 0.08814,
+      "graph_scoped_seconds": 0.04944,
+      "ratio": 1.783,
+      "reachable": 0,
+      "repository": "logrus",
+      "sha": "457e372460"
+    }
+  ],
+  "schema_version": 1,
+  "summary": "Over 200 revisions, deciding the refresh set costs 416 ms per revision when every prompt is rebuilt and 155 ms when the graph scopes the work to reachable artifacts, a factor of 2.7. Against the 3303 ms of model time the same revision issues (3.732 calls at 0.885s under batch-invariant kernels), the maintenance layer is 12.6% of the total unscoped and 4.7% scoped. The graph therefore does not decide what to recompute -- it decides what to re-hash -- and it stops being optional when the artifact-to-change ratio grows enough for that percentage to matter."
+}

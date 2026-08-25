@@ -1,0 +1,45 @@
+{
+  "backend": {
+    "batch_shape_policy": "per_request",
+    "rows_by_bucket": {
+      "512": 8,
+      "1024": 4,
+      "2048": 2,
+      "4096": 1,
+      "8192": 1
+    },
+    "sequence_buckets": [
+      512,
+      1024,
+      2048,
+      4096,
+      8192
+    ]
+  },
+  "completed_at_utc": "2026-08-15T17:13:15.780170+00:00",
+  "composition_invariance": {
+    "pairs": 320,
+    "rate": 1.0,
+    "run_a_requests": 320,
+    "run_b_requests": 384,
+    "token_identical": 320
+  },
+  "config_path": "/home/dragonfly/codes/VLDB 2026-LLM/config_ada4.yaml",
+  "cross_instance_reproducibility": {
+    "accidentally_same_instance": 0,
+    "decision_agreement_rate": 1.0,
+    "decision_comparable_pairs": 181,
+    "decision_identical": 181,
+    "pairs": 208,
+    "rate": 1.0,
+    "text_identical_rate": 1.0,
+    "token_identical": 208
+  },
+  "same_instance_repeat": {
+    "pairs": 120,
+    "rate": 1.0,
+    "token_identical": 120
+  },
+  "schema_version": 1,
+  "wall_seconds": 3268.7645422555506
+}

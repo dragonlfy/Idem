@@ -1,0 +1,108 @@
+{
+  "pearson_log_reach_vs_log_reduction": 0.14777611703314905,
+  "pearson_reach_vs_reduction": 0.26310378184725347,
+  "rows": [
+    {
+      "artifacts_at_head": 46,
+      "language": "python",
+      "mean_single_file_B4_reach": 0.20153,
+      "measured_reduction_vs_B4": 3.4667,
+      "median_single_file_B4_reach": 0.13043,
+      "modules": 6,
+      "repository": "requests",
+      "source_files": 37
+    },
+    {
+      "artifacts_at_head": 97,
+      "language": "python",
+      "mean_single_file_B4_reach": 0.07349,
+      "measured_reduction_vs_B4": 1.9588,
+      "median_single_file_B4_reach": 0.04124,
+      "modules": 16,
+      "repository": "click",
+      "source_files": 78
+    },
+    {
+      "artifacts_at_head": 107,
+      "language": "python",
+      "mean_single_file_B4_reach": 0.09684,
+      "measured_reduction_vs_B4": 1.7411,
+      "median_single_file_B4_reach": 0.03738,
+      "modules": 21,
+      "repository": "flask",
+      "source_files": 83
+    },
+    {
+      "artifacts_at_head": 65,
+      "language": "python",
+      "mean_single_file_B4_reach": 0.10549,
+      "measured_reduction_vs_B4": 3.0714,
+      "median_single_file_B4_reach": 0.06154,
+      "modules": 6,
+      "repository": "attrs",
+      "source_files": 56
+    },
+    {
+      "artifacts_at_head": 182,
+      "language": "javascript",
+      "mean_single_file_B4_reach": 0.02751,
+      "measured_reduction_vs_B4": 2.2167,
+      "median_single_file_B4_reach": 0.02198,
+      "modules": 38,
+      "repository": "express",
+      "source_files": 141
+    },
+    {
+      "artifacts_at_head": 47,
+      "language": "javascript",
+      "mean_single_file_B4_reach": 0.12078,
+      "measured_reduction_vs_B4": 1.9143,
+      "median_single_file_B4_reach": 0.08511,
+      "modules": 10,
+      "repository": "lodash",
+      "source_files": 34
+    },
+    {
+      "artifacts_at_head": 21,
+      "language": "javascript",
+      "mean_single_file_B4_reach": 0.28231,
+      "measured_reduction_vs_B4": 1.92,
+      "median_single_file_B4_reach": 0.19048,
+      "modules": 4,
+      "repository": "chalk",
+      "source_files": 14
+    },
+    {
+      "artifacts_at_head": 108,
+      "language": "go",
+      "mean_single_file_B4_reach": 0.08711,
+      "measured_reduction_vs_B4": 1.5914,
+      "median_single_file_B4_reach": 0.10185,
+      "modules": 7,
+      "repository": "gin",
+      "source_files": 98
+    },
+    {
+      "artifacts_at_head": 41,
+      "language": "go",
+      "mean_single_file_B4_reach": 0.10434,
+      "measured_reduction_vs_B4": 1.122,
+      "median_single_file_B4_reach": 0.09756,
+      "modules": 2,
+      "repository": "cobra",
+      "source_files": 36
+    },
+    {
+      "artifacts_at_head": 62,
+      "language": "go",
+      "mean_single_file_B4_reach": 0.09282,
+      "measured_reduction_vs_B4": 1.3458,
+      "median_single_file_B4_reach": 0.06452,
+      "modules": 6,
+      "repository": "logrus",
+      "source_files": 53
+    }
+  ],
+  "schema_version": 1,
+  "summary": "Single-file B4 reach -- the fraction of all artifacts that dependency-triggered refresh recomputes for a change to one file, measured from the provenance graph at HEAD and independent of any saving count -- ranges 0.028 to 0.282 across the ten repositories. It does NOT predict the measured reduction against dependency-triggered refresh (r=0.26; r=0.15 in logs), and neither do repository size (r=-0.02) or change locality (r=-0.11), both reported in F12. The intuitive story -- that the advantage tracks how dense the import graph is -- is therefore not supported. What does account for the gap is not a graph statistic but the difference between what a prompt reads and what dependency analysis assumes it reads; that decomposition is exact and is reported in F13_pruning_gap."
+}

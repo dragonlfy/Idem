@@ -1,0 +1,31 @@
+{
+  "per_repository": [
+    {
+      "AB_calls": 44,
+      "B0_calls": 777,
+      "comparisons": 777,
+      "repository": "requests",
+      "revisions": 21,
+      "stale": 0
+    },
+    {
+      "AB_calls": 39,
+      "B0_calls": 276,
+      "comparisons": 276,
+      "repository": "chalk",
+      "revisions": 21,
+      "stale": 0
+    }
+  ],
+  "saving_vs_B0": 0.921178,
+  "schema_version": 1,
+  "summary": "Running the pipeline for real over 42 revisions of 2 repositories, full recomputation issues 1053 calls and the two deterministic layers issue 83 (92.1% fewer). Comparing the two artifact stores after every revision, 1053 artifact-revisions were checked and 0 differed. The saving is therefore lossless in the strict sense: every artifact the maintained store carried forward is byte-identical to what regenerating it would have produced.",
+  "totals": {
+    "AB_calls": 83,
+    "B0_calls": 1053,
+    "comparisons": 1053,
+    "stale": 0
+  },
+  "violations": [],
+  "wall_seconds": 5015.2
+}

@@ -1,0 +1,175 @@
+{
+  "levels": {
+    "none": {
+      "cosmetic_absorption_rate": 0.0,
+      "files_normalized": 336,
+      "files_without_proof": 0,
+      "normalizer_methods": {
+        "none": 336
+      },
+      "proof_backed_rate": 1.0,
+      "real_history_by_type": {
+        "addition_only": {
+          "absorbed": 0,
+          "absorption_rate": 0.0,
+          "events": 37
+        },
+        "comment_only": {
+          "absorbed": 0,
+          "absorption_rate": 0.0,
+          "events": 16
+        },
+        "deletion_only": {
+          "absorbed": 0,
+          "absorption_rate": 0.0,
+          "events": 26
+        },
+        "logic_change": {
+          "absorbed": 0,
+          "absorption_rate": 0.0,
+          "events": 85
+        },
+        "rename_only": {
+          "absorbed": 0,
+          "absorption_rate": 0.0,
+          "events": 1
+        },
+        "whitespace_only": {
+          "absorbed": 0,
+          "absorption_rate": 0.0,
+          "events": 3
+        }
+      },
+      "substantive_absorbed": 0,
+      "substantive_absorption_rate": 0.0,
+      "substantive_events": 149,
+      "synthetic_absorption": {
+        "comment_only": {
+          "absorbed": 0,
+          "absorption_rate": 0.0,
+          "events": 53
+        },
+        "whitespace_only": {
+          "absorbed": 0,
+          "absorption_rate": 0.0,
+          "events": 53
+        }
+      }
+    },
+    "whitespace": {
+      "cosmetic_absorption_rate": 0.105263,
+      "files_normalized": 336,
+      "files_without_proof": 0,
+      "normalizer_methods": {
+        "brace_reindent": 222,
+        "python_tokenize": 114
+      },
+      "proof_backed_rate": 1.0,
+      "real_history_by_type": {
+        "addition_only": {
+          "absorbed": 0,
+          "absorption_rate": 0.0,
+          "events": 37
+        },
+        "comment_only": {
+          "absorbed": 0,
+          "absorption_rate": 0.0,
+          "events": 16
+        },
+        "deletion_only": {
+          "absorbed": 0,
+          "absorption_rate": 0.0,
+          "events": 26
+        },
+        "logic_change": {
+          "absorbed": 0,
+          "absorption_rate": 0.0,
+          "events": 85
+        },
+        "rename_only": {
+          "absorbed": 0,
+          "absorption_rate": 0.0,
+          "events": 1
+        },
+        "whitespace_only": {
+          "absorbed": 2,
+          "absorption_rate": 0.666667,
+          "events": 3
+        }
+      },
+      "substantive_absorbed": 0,
+      "substantive_absorption_rate": 0.0,
+      "substantive_events": 149,
+      "synthetic_absorption": {
+        "comment_only": {
+          "absorbed": 0,
+          "absorption_rate": 0.0,
+          "events": 53
+        },
+        "whitespace_only": {
+          "absorbed": 18,
+          "absorption_rate": 0.339623,
+          "events": 53
+        }
+      }
+    },
+    "whitespace_comments": {
+      "cosmetic_absorption_rate": 1.0,
+      "files_normalized": 336,
+      "files_without_proof": 0,
+      "normalizer_methods": {
+        "brace_reindent": 222,
+        "python_ast_unparse": 114
+      },
+      "proof_backed_rate": 1.0,
+      "real_history_by_type": {
+        "addition_only": {
+          "absorbed": 0,
+          "absorption_rate": 0.0,
+          "events": 37
+        },
+        "comment_only": {
+          "absorbed": 16,
+          "absorption_rate": 1.0,
+          "events": 16
+        },
+        "deletion_only": {
+          "absorbed": 0,
+          "absorption_rate": 0.0,
+          "events": 26
+        },
+        "logic_change": {
+          "absorbed": 0,
+          "absorption_rate": 0.0,
+          "events": 85
+        },
+        "rename_only": {
+          "absorbed": 0,
+          "absorption_rate": 0.0,
+          "events": 1
+        },
+        "whitespace_only": {
+          "absorbed": 3,
+          "absorption_rate": 1.0,
+          "events": 3
+        }
+      },
+      "substantive_absorbed": 0,
+      "substantive_absorption_rate": 0.0,
+      "substantive_events": 149,
+      "synthetic_absorption": {
+        "comment_only": {
+          "absorbed": 53,
+          "absorption_rate": 1.0,
+          "events": 53
+        },
+        "whitespace_only": {
+          "absorbed": 51,
+          "absorption_rate": 0.962264,
+          "events": 53
+        }
+      }
+    }
+  },
+  "schema_version": 1
+}

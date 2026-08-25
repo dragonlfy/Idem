@@ -1,0 +1,112 @@
+{
+  "calls_per_revision": {
+    "B0": 75.817,
+    "B4": 7.207,
+    "B4_hash": 3.732,
+    "ours": 3.732
+  },
+  "examples_pruned_beyond_hash": [],
+  "per_repository": [
+    {
+      "B0": 1800,
+      "B4": 312,
+      "B4_hash": 90,
+      "ours": 90,
+      "pruned_beyond_hash": 0,
+      "reduction_vs_B4_hash": 1.0,
+      "repository": "requests"
+    },
+    {
+      "B0": 3741,
+      "B4": 570,
+      "B4_hash": 291,
+      "ours": 291,
+      "pruned_beyond_hash": 0,
+      "reduction_vs_B4_hash": 1.0,
+      "repository": "click"
+    },
+    {
+      "B0": 4240,
+      "B4": 881,
+      "B4_hash": 506,
+      "ours": 506,
+      "pruned_beyond_hash": 0,
+      "reduction_vs_B4_hash": 1.0,
+      "repository": "flask"
+    },
+    {
+      "B0": 2522,
+      "B4": 258,
+      "B4_hash": 84,
+      "ours": 84,
+      "pruned_beyond_hash": 0,
+      "reduction_vs_B4_hash": 1.0,
+      "repository": "attrs"
+    },
+    {
+      "B0": 7240,
+      "B4": 133,
+      "B4_hash": 60,
+      "ours": 60,
+      "pruned_beyond_hash": 0,
+      "reduction_vs_B4_hash": 1.0,
+      "repository": "express"
+    },
+    {
+      "B0": 1853,
+      "B4": 201,
+      "B4_hash": 105,
+      "ours": 105,
+      "pruned_beyond_hash": 0,
+      "reduction_vs_B4_hash": 1.0,
+      "repository": "lodash"
+    },
+    {
+      "B0": 763,
+      "B4": 144,
+      "B4_hash": 75,
+      "ours": 75,
+      "pruned_beyond_hash": 0,
+      "reduction_vs_B4_hash": 1.0,
+      "repository": "chalk"
+    },
+    {
+      "B0": 4265,
+      "B4": 148,
+      "B4_hash": 93,
+      "ours": 93,
+      "pruned_beyond_hash": 0,
+      "reduction_vs_B4_hash": 1.0,
+      "repository": "gin"
+    },
+    {
+      "B0": 1612,
+      "B4": 92,
+      "B4_hash": 82,
+      "ours": 82,
+      "pruned_beyond_hash": 0,
+      "reduction_vs_B4_hash": 1.0,
+      "repository": "cobra"
+    },
+    {
+      "B0": 2291,
+      "B4": 144,
+      "B4_hash": 107,
+      "ours": 107,
+      "pruned_beyond_hash": 0,
+      "reduction_vs_B4_hash": 1.0,
+      "repository": "logrus"
+    }
+  ],
+  "reduction_vs_B4": 1.931,
+  "reduction_vs_B4_hash": 1.0,
+  "revisions": 400,
+  "schema_version": 1,
+  "totals": {
+    "B0": 30327,
+    "B4": 2883,
+    "B4_hash": 1493,
+    "ours": 1493,
+    "pruned_beyond_hash": 0
+  }
+}
